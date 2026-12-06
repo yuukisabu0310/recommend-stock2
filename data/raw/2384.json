@@ -1,7 +1,7 @@
 {
   "ticker": "2384",
   "japanese_ticker": "2384.T",
-  "fetch_date": "2026-12-05T04:08:39.633020",
+  "fetch_date": "2026-12-06T03:47:54.852022",
   "financials": {
     "Tax Effect Of Unusual Items": {
       "2025-12-31 00:00:00": -243133000.0,
@@ -1037,7 +1037,7 @@
     "regularMarketDayLow": 5700.0,
     "regularMarketDayHigh": 5940.0,
     "dividendRate": 240.0,
-    "dividendYield": 4.17,
+    "dividendYield": 4.04,
     "exDividendDate": 1798502400,
     "payoutRatio": 0.17940001,
     "fiveYearAvgDividendYield": 2.12,
@@ -1084,13 +1084,13 @@
     "netIncomeToCommon": 15909000192,
     "trailingEps": 481.68,
     "forwardEps": 282.0,
-    "pegRatio": 0.84,
+    "pegRatio": 0.87,
     "lastSplitFactor": "3:1",
     "lastSplitDate": 1401235200,
     "enterpriseToRevenue": 0.605,
     "enterpriseToEbitda": 8.283,
-    "52WeekChange": 0.60540545,
-    "SandP52WeekChange": 0.07795465,
+    "52WeekChange": 0.5631579,
+    "SandP52WeekChange": 0.065808654,
     "lastDividendValue": 120.0,
     "lastDividendDate": 1798502400,
     "quoteType": "EQUITY",
@@ -1130,30 +1130,14 @@
     "exchange": "JPX",
     "hasPrePostMarketData": false,
     "firstTradeDateMilliseconds": 1266796800000,
-    "corporateActions": [
-      {
-        "header": "Dividend",
-        "message": "2384.T announced a cash dividend of JPY 120.00 with an ex-date of Dec. 29, 2026",
-        "meta": {
-          "eventType": "DIVIDEND",
-          "dateEpochMs": 1798470000000,
-          "amount": "120.00"
-        }
-      }
-    ],
-    "regularMarketTime": 1796365800,
-    "messageBoardId": "finmb_10732546",
-    "exchangeTimezoneName": "Asia/Tokyo",
-    "exchangeTimezoneShortName": "JST",
-    "gmtOffSetMilliseconds": 32400000,
-    "market": "jp_market",
-    "esgPopulated": false,
+    "fullExchangeName": "Tokyo",
+    "averageDailyVolume3Month": 105201,
     "fiftyTwoWeekLowChange": 2315.0,
     "fiftyTwoWeekLowChangePercent": 0.6386207,
     "fiftyTwoWeekRange": "3625.0 - 6030.0",
     "fiftyTwoWeekHighChange": -90.0,
     "fiftyTwoWeekHighChangePercent": -0.014925373,
-    "fiftyTwoWeekChangePercent": 60.540546,
+    "fiftyTwoWeekChangePercent": 56.315792,
     "earningsTimestampStart": 1754452800,
     "earningsTimestampEnd": 1754971200,
     "isEarningsDateEstimate": true,
@@ -1167,15 +1151,31 @@
     "exchangeDataDelayedBy": 20,
     "averageAnalystRating": "1.5 - Strong Buy",
     "cryptoTradeable": false,
+    "marketState": "CLOSED",
+    "corporateActions": [
+      {
+        "header": "Dividend",
+        "message": "2384.T announced a cash dividend of JPY 120.00 with an ex-date of Dec. 29, 2026",
+        "meta": {
+          "eventType": "DIVIDEND",
+          "dateEpochMs": 1798470000000,
+          "amount": "120.00"
+        }
+      }
+    ],
+    "regularMarketTime": 1796365800,
     "shortName": "SBS HOLDINGS INC",
     "longName": "SBS Holdings, Inc.",
     "regularMarketChange": 190.0,
     "regularMarketChangePercent": 3.3043478,
     "regularMarketPrice": 5940.0,
     "regularMarketDayRange": "5700.0 - 5940.0",
-    "fullExchangeName": "Tokyo",
-    "averageDailyVolume3Month": 105201,
-    "marketState": "CLOSED",
+    "messageBoardId": "finmb_10732546",
+    "exchangeTimezoneName": "Asia/Tokyo",
+    "exchangeTimezoneShortName": "JST",
+    "gmtOffSetMilliseconds": 32400000,
+    "market": "jp_market",
+    "esgPopulated": false,
     "isCMEFuture": false,
     "trailingPegRatio": null
   }
