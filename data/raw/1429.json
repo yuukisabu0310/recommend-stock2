@@ -1,7 +1,7 @@
 {
   "ticker": "1429",
   "japanese_ticker": "1429.T",
-  "fetch_date": "2026-12-12T12:02:48.583389",
+  "fetch_date": "2026-12-13T09:52:47.508970",
   "financials": {
     "Tax Effect Of Unusual Items": {
       "2025-12-31 00:00:00": 1573614.0,
@@ -1165,7 +1165,7 @@
     "netIncomeToCommon": 1967031040,
     "trailingEps": 61.24,
     "forwardEps": 82.1,
-    "pegRatio": 1.01,
+    "pegRatio": 1.0,
     "lastSplitFactor": "5:1",
     "lastSplitDate": 1419552000,
     "enterpriseToRevenue": 0.743,
@@ -1202,7 +1202,34 @@
     "quoteSourceName": "Delayed Quote",
     "triggerable": false,
     "customPriceAlertConfidence": "LOW",
+    "marketState": "CLOSED",
+    "shortName": "NIPPON AQUA CO LTD",
+    "longName": "Nippon Aqua Co., Ltd.",
     "exchange": "JPX",
+    "messageBoardId": "finmb_107241451",
+    "exchangeTimezoneName": "Asia/Tokyo",
+    "exchangeTimezoneShortName": "JST",
+    "gmtOffSetMilliseconds": 32400000,
+    "market": "jp_market",
+    "esgPopulated": false,
+    "corporateActions": [
+      {
+        "header": "Dividend",
+        "message": "1429.T announced a cash dividend of JPY 35.00 with an ex-date of Dec. 29, 2026",
+        "meta": {
+          "eventType": "DIVIDEND",
+          "dateEpochMs": 1798470000000,
+          "amount": "35.00"
+        }
+      }
+    ],
+    "regularMarketTime": 1796970600,
+    "hasPrePostMarketData": false,
+    "firstTradeDateMilliseconds": 1386892800000,
+    "regularMarketChange": -11.0,
+    "regularMarketChangePercent": -1.458886,
+    "regularMarketPrice": 743.0,
+    "regularMarketDayRange": "743.0 - 752.0",
     "fullExchangeName": "Tokyo",
     "averageDailyVolume3Month": 93215,
     "fiftyTwoWeekLowChange": 65.0,
@@ -1223,33 +1250,6 @@
     "sourceInterval": 15,
     "exchangeDataDelayedBy": 20,
     "cryptoTradeable": false,
-    "longName": "Nippon Aqua Co., Ltd.",
-    "marketState": "CLOSED",
-    "hasPrePostMarketData": false,
-    "firstTradeDateMilliseconds": 1386892800000,
-    "regularMarketChange": -11.0,
-    "regularMarketChangePercent": -1.458886,
-    "regularMarketPrice": 743.0,
-    "regularMarketDayRange": "743.0 - 752.0",
-    "corporateActions": [
-      {
-        "header": "Dividend",
-        "message": "1429.T announced a cash dividend of JPY 35.00 with an ex-date of Dec. 29, 2026",
-        "meta": {
-          "eventType": "DIVIDEND",
-          "dateEpochMs": 1798470000000,
-          "amount": "35.00"
-        }
-      }
-    ],
-    "regularMarketTime": 1796970600,
-    "shortName": "NIPPON AQUA CO LTD",
-    "messageBoardId": "finmb_107241451",
-    "exchangeTimezoneName": "Asia/Tokyo",
-    "exchangeTimezoneShortName": "JST",
-    "gmtOffSetMilliseconds": 32400000,
-    "market": "jp_market",
-    "esgPopulated": false,
     "isCMEFuture": false,
     "trailingPegRatio": null
   }

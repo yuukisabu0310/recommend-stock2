@@ -1,7 +1,7 @@
 {
   "ticker": "2702",
   "japanese_ticker": "2702.T",
-  "fetch_date": "2026-12-12T12:13:48.662736",
+  "fetch_date": "2026-12-13T10:03:49.118807",
   "financials": {
     "Tax Effect Of Unusual Items": {
       "2025-12-31 00:00:00": -1159869000.0,
@@ -1040,7 +1040,7 @@
     "netIncomeToCommon": 37319999488,
     "trailingEps": 280.69,
     "forwardEps": 238.67,
-    "pegRatio": 3.19,
+    "pegRatio": 3.14,
     "enterpriseToRevenue": 2.982,
     "enterpriseToEbitda": 16.262,
     "52WeekChange": 0.50553,
@@ -1080,9 +1080,40 @@
     "quoteSourceName": "Delayed Quote",
     "triggerable": false,
     "customPriceAlertConfidence": "LOW",
+    "exchange": "JPX",
+    "cryptoTradeable": false,
+    "shortName": "MCDONALD'S HOLDINGS COMPANY(JAP",
+    "longName": "McDonald's Holdings Company (Japan), Ltd.",
+    "marketState": "CLOSED",
+    "corporateActions": [
+      {
+        "header": "Dividend",
+        "message": "2702.T announced a cash dividend of JPY 64.00 with an ex-date of Dec. 29, 2026",
+        "meta": {
+          "eventType": "DIVIDEND",
+          "dateEpochMs": 1798470000000,
+          "amount": "64.00"
+        }
+      }
+    ],
+    "regularMarketTime": 1796970600,
+    "messageBoardId": "finmb_6561811",
+    "exchangeTimezoneName": "Asia/Tokyo",
+    "exchangeTimezoneShortName": "JST",
+    "gmtOffSetMilliseconds": 32400000,
+    "market": "jp_market",
+    "esgPopulated": false,
     "hasPrePostMarketData": false,
     "firstTradeDateMilliseconds": 996105600000,
-    "exchange": "JPX",
+    "regularMarketChange": -153.0,
+    "regularMarketChangePercent": -1.5370705,
+    "regularMarketPrice": 9801.0,
+    "regularMarketDayRange": "9580.0 - 9951.0",
+    "fullExchangeName": "Tokyo",
+    "averageDailyVolume3Month": 1077725,
+    "fiftyTwoWeekLowChange": 3531.0,
+    "fiftyTwoWeekLowChangePercent": 0.5631579,
+    "fiftyTwoWeekRange": "6270.0 - 10485.0",
     "fiftyTwoWeekHighChange": -684.0,
     "fiftyTwoWeekHighChangePercent": -0.065236054,
     "fiftyTwoWeekChangePercent": 50.553,
@@ -1100,37 +1131,6 @@
     "twoHundredDayAverageChangePercent": 0.20255601,
     "sourceInterval": 15,
     "exchangeDataDelayedBy": 20,
-    "cryptoTradeable": false,
-    "shortName": "MCDONALD'S HOLDINGS COMPANY(JAP",
-    "longName": "McDonald's Holdings Company (Japan), Ltd.",
-    "corporateActions": [
-      {
-        "header": "Dividend",
-        "message": "2702.T announced a cash dividend of JPY 64.00 with an ex-date of Dec. 29, 2026",
-        "meta": {
-          "eventType": "DIVIDEND",
-          "dateEpochMs": 1798470000000,
-          "amount": "64.00"
-        }
-      }
-    ],
-    "regularMarketTime": 1796970600,
-    "marketState": "CLOSED",
-    "messageBoardId": "finmb_6561811",
-    "exchangeTimezoneName": "Asia/Tokyo",
-    "exchangeTimezoneShortName": "JST",
-    "gmtOffSetMilliseconds": 32400000,
-    "market": "jp_market",
-    "esgPopulated": false,
-    "regularMarketChange": -153.0,
-    "regularMarketChangePercent": -1.5370705,
-    "regularMarketPrice": 9801.0,
-    "regularMarketDayRange": "9580.0 - 9951.0",
-    "fullExchangeName": "Tokyo",
-    "averageDailyVolume3Month": 1077725,
-    "fiftyTwoWeekLowChange": 3531.0,
-    "fiftyTwoWeekLowChangePercent": 0.5631579,
-    "fiftyTwoWeekRange": "6270.0 - 10485.0",
     "isCMEFuture": false,
     "trailingPegRatio": null
   }

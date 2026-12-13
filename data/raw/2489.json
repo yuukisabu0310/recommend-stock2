@@ -1,7 +1,7 @@
 {
   "ticker": "2489",
   "japanese_ticker": "2489.T",
-  "fetch_date": "2026-12-12T12:12:07.925409",
+  "fetch_date": "2026-12-13T10:02:08.906301",
   "financials": {
     "Tax Effect Of Unusual Items": {
       "2025-12-31 00:00:00": 22202694.4,
@@ -1055,29 +1055,6 @@
     "triggerable": false,
     "customPriceAlertConfidence": "LOW",
     "exchange": "JPX",
-    "shortName": "ADWAYS INC",
-    "longName": "Adways Inc.",
-    "corporateActions": [
-      {
-        "header": "Dividend",
-        "message": "2489.T announced a cash dividend of JPY 6.75 with an ex-date of Dec. 29, 2026",
-        "meta": {
-          "eventType": "DIVIDEND",
-          "dateEpochMs": 1798470000000,
-          "amount": "6.75"
-        }
-      }
-    ],
-    "regularMarketTime": 1796970600,
-    "messageBoardId": "finmb_27340254",
-    "exchangeTimezoneName": "Asia/Tokyo",
-    "exchangeTimezoneShortName": "JST",
-    "gmtOffSetMilliseconds": 32400000,
-    "market": "jp_market",
-    "esgPopulated": false,
-    "marketState": "CLOSED",
-    "hasPrePostMarketData": false,
-    "firstTradeDateMilliseconds": 1150761600000,
     "regularMarketChange": -3.0,
     "regularMarketChangePercent": -0.93457943,
     "regularMarketPrice": 318.0,
@@ -1102,6 +1079,29 @@
     "sourceInterval": 15,
     "exchangeDataDelayedBy": 20,
     "cryptoTradeable": false,
+    "hasPrePostMarketData": false,
+    "firstTradeDateMilliseconds": 1150761600000,
+    "marketState": "CLOSED",
+    "shortName": "ADWAYS INC",
+    "longName": "Adways Inc.",
+    "corporateActions": [
+      {
+        "header": "Dividend",
+        "message": "2489.T announced a cash dividend of JPY 6.75 with an ex-date of Dec. 29, 2026",
+        "meta": {
+          "eventType": "DIVIDEND",
+          "dateEpochMs": 1798470000000,
+          "amount": "6.75"
+        }
+      }
+    ],
+    "regularMarketTime": 1796970600,
+    "messageBoardId": "finmb_27340254",
+    "exchangeTimezoneName": "Asia/Tokyo",
+    "exchangeTimezoneShortName": "JST",
+    "gmtOffSetMilliseconds": 32400000,
+    "market": "jp_market",
+    "esgPopulated": false,
     "isCMEFuture": false,
     "trailingPegRatio": null
   }

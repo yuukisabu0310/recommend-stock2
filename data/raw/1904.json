@@ -1,7 +1,7 @@
 {
   "ticker": "1904",
   "japanese_ticker": "1904.T",
-  "fetch_date": "2026-12-12T12:05:37.614119",
+  "fetch_date": "2026-12-13T09:55:38.457490",
   "financials": {
     "Tax Effect Of Unusual Items": {
       "2026-03-31 00:00:00": 65793670.0,
@@ -1226,7 +1226,7 @@
     "earningsQuarterlyGrowth": -0.727,
     "netIncomeToCommon": 2832999936,
     "trailingEps": 90.03,
-    "pegRatio": 0.25,
+    "pegRatio": 0.24,
     "lastSplitFactor": "4:1",
     "lastSplitDate": 1790640000,
     "enterpriseToRevenue": 0.253,
@@ -1268,12 +1268,11 @@
     "exchange": "JPX",
     "hasPrePostMarketData": false,
     "firstTradeDateMilliseconds": 946944000000,
-    "shortName": "TAISEI ONCHO CO",
-    "longName": "Taisei Oncho Co., Ltd.",
     "regularMarketChange": -19.0,
     "regularMarketChangePercent": -1.6843971,
     "regularMarketPrice": 1109.0,
     "regularMarketDayRange": "1109.0 - 1120.0",
+    "cryptoTradeable": false,
     "fullExchangeName": "Tokyo",
     "averageDailyVolume3Month": 46977,
     "fiftyTwoWeekLowChange": 67.0,
@@ -1282,7 +1281,6 @@
     "fiftyTwoWeekHighChange": -298.5,
     "fiftyTwoWeekHighChangePercent": -0.21207815,
     "fiftyTwoWeekChangePercent": 1.1630535,
-    "marketState": "CLOSED",
     "earningsTimestampStart": 1747117800,
     "earningsTimestampEnd": 1747117800,
     "isEarningsDateEstimate": false,
@@ -1293,7 +1291,7 @@
     "twoHundredDayAverageChangePercent": -0.11843496,
     "sourceInterval": 15,
     "exchangeDataDelayedBy": 20,
-    "cryptoTradeable": false,
+    "marketState": "CLOSED",
     "corporateActions": [],
     "regularMarketTime": 1796970600,
     "messageBoardId": "finmb_5509165",
@@ -1302,6 +1300,8 @@
     "gmtOffSetMilliseconds": 32400000,
     "market": "jp_market",
     "esgPopulated": false,
+    "shortName": "TAISEI ONCHO CO",
+    "longName": "Taisei Oncho Co., Ltd.",
     "isCMEFuture": false,
     "trailingPegRatio": null
   }

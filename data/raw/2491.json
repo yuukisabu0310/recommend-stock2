@@ -1,7 +1,7 @@
 {
   "ticker": "2491",
   "japanese_ticker": "2491.T",
-  "fetch_date": "2026-12-12T12:12:09.872489",
+  "fetch_date": "2026-12-13T10:02:10.552518",
   "financials": {
     "Tax Effect Of Unusual Items": {
       "2025-12-31 00:00:00": -99926400.0,
@@ -1090,9 +1090,32 @@
     "quoteSourceName": "Delayed Quote",
     "triggerable": false,
     "customPriceAlertConfidence": "LOW",
-    "cryptoTradeable": false,
+    "corporateActions": [
+      {
+        "header": "Dividend",
+        "message": "2491.T announced a cash dividend of JPY 8.00 with an ex-date of Dec. 29, 2026",
+        "meta": {
+          "eventType": "DIVIDEND",
+          "dateEpochMs": 1798470000000,
+          "amount": "8.00"
+        }
+      }
+    ],
+    "regularMarketTime": 1796970600,
     "exchange": "JPX",
-    "marketState": "CLOSED",
+    "messageBoardId": "finmb_89806",
+    "exchangeTimezoneName": "Asia/Tokyo",
+    "exchangeTimezoneShortName": "JST",
+    "gmtOffSetMilliseconds": 32400000,
+    "market": "jp_market",
+    "esgPopulated": false,
+    "hasPrePostMarketData": false,
+    "firstTradeDateMilliseconds": 1154304000000,
+    "regularMarketChange": -10.0,
+    "regularMarketChangePercent": -2.232143,
+    "regularMarketPrice": 438.0,
+    "regularMarketDayRange": "438.0 - 442.0",
+    "fullExchangeName": "Tokyo",
     "averageDailyVolume3Month": 167916,
     "fiftyTwoWeekLowChange": 79.0,
     "fiftyTwoWeekLowChangePercent": 0.22005571,
@@ -1106,38 +1129,15 @@
     "isEarningsDateEstimate": false,
     "epsTrailingTwelveMonths": -113.84,
     "epsForward": 117.06,
+    "marketState": "CLOSED",
     "fiftyDayAverageChange": 9.100006,
     "fiftyDayAverageChangePercent": 0.021217082,
     "twoHundredDayAverageChange": -17.170013,
     "twoHundredDayAverageChangePercent": -0.037722196,
     "sourceInterval": 15,
     "exchangeDataDelayedBy": 20,
-    "regularMarketChange": -10.0,
-    "regularMarketChangePercent": -2.232143,
-    "regularMarketPrice": 438.0,
-    "regularMarketDayRange": "438.0 - 442.0",
-    "fullExchangeName": "Tokyo",
-    "firstTradeDateMilliseconds": 1154304000000,
+    "cryptoTradeable": false,
     "shortName": "VALUECOMMERCE CO.LTD.",
-    "hasPrePostMarketData": false,
-    "messageBoardId": "finmb_89806",
-    "exchangeTimezoneName": "Asia/Tokyo",
-    "exchangeTimezoneShortName": "JST",
-    "gmtOffSetMilliseconds": 32400000,
-    "market": "jp_market",
-    "esgPopulated": false,
-    "corporateActions": [
-      {
-        "header": "Dividend",
-        "message": "2491.T announced a cash dividend of JPY 8.00 with an ex-date of Dec. 29, 2026",
-        "meta": {
-          "eventType": "DIVIDEND",
-          "dateEpochMs": 1798470000000,
-          "amount": "8.00"
-        }
-      }
-    ],
-    "regularMarketTime": 1796970600,
     "longName": "ValueCommerce Co., Ltd.",
     "isCMEFuture": false,
     "trailingPegRatio": null

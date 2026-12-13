@@ -1,7 +1,7 @@
 {
   "ticker": "2499",
   "japanese_ticker": "2499.T",
-  "fetch_date": "2026-12-12T12:12:19.591619",
+  "fetch_date": "2026-12-13T10:02:19.436904",
   "financials": {
     "Tax Effect Of Unusual Items": {
       "2025-12-31 00:00:00": 8170565.0,
@@ -936,7 +936,7 @@
     "earningsQuarterlyGrowth": 3.66,
     "netIncomeToCommon": 339000000,
     "trailingEps": 37.46,
-    "pegRatio": 0.18,
+    "pegRatio": 0.17,
     "lastSplitFactor": "100:1",
     "lastSplitDate": 1372204800,
     "enterpriseToRevenue": 0.841,
@@ -974,16 +974,6 @@
     "triggerable": false,
     "customPriceAlertConfidence": "LOW",
     "exchange": "JPX",
-    "messageBoardId": "finmb_28606947",
-    "exchangeTimezoneName": "Asia/Tokyo",
-    "exchangeTimezoneShortName": "JST",
-    "gmtOffSetMilliseconds": 32400000,
-    "market": "jp_market",
-    "esgPopulated": false,
-    "earningsTimestampStart": 1754978400,
-    "earningsTimestampEnd": 1755496800,
-    "isEarningsDateEstimate": true,
-    "epsTrailingTwelveMonths": 37.46,
     "fiftyDayAverageChange": 24.899994,
     "fiftyDayAverageChangePercent": 0.07803194,
     "twoHundredDayAverageChange": 35.609985,
@@ -991,19 +981,6 @@
     "sourceInterval": 15,
     "exchangeDataDelayedBy": 20,
     "cryptoTradeable": false,
-    "marketState": "CLOSED",
-    "corporateActions": [
-      {
-        "header": "Dividend",
-        "message": "2499.T announced a cash dividend of JPY 5.00 with an ex-date of Dec. 29, 2026",
-        "meta": {
-          "eventType": "DIVIDEND",
-          "dateEpochMs": 1798470000000,
-          "amount": "5.00"
-        }
-      }
-    ],
-    "regularMarketTime": 1796970600,
     "hasPrePostMarketData": false,
     "firstTradeDateMilliseconds": 1266883200000,
     "regularMarketChange": -1.0,
@@ -1018,8 +995,31 @@
     "fiftyTwoWeekHighChange": -77.0,
     "fiftyTwoWeekHighChangePercent": -0.18289787,
     "fiftyTwoWeekChangePercent": -4.9723744,
+    "earningsTimestampStart": 1754978400,
+    "earningsTimestampEnd": 1755496800,
+    "isEarningsDateEstimate": true,
+    "epsTrailingTwelveMonths": 37.46,
     "shortName": "NIHONWASOU HOLDINGS INC",
     "longName": "Nihonwasou Holdings, Inc.",
+    "messageBoardId": "finmb_28606947",
+    "exchangeTimezoneName": "Asia/Tokyo",
+    "exchangeTimezoneShortName": "JST",
+    "gmtOffSetMilliseconds": 32400000,
+    "market": "jp_market",
+    "esgPopulated": false,
+    "corporateActions": [
+      {
+        "header": "Dividend",
+        "message": "2499.T announced a cash dividend of JPY 5.00 with an ex-date of Dec. 29, 2026",
+        "meta": {
+          "eventType": "DIVIDEND",
+          "dateEpochMs": 1798470000000,
+          "amount": "5.00"
+        }
+      }
+    ],
+    "regularMarketTime": 1796970600,
+    "marketState": "CLOSED",
     "isCMEFuture": false,
     "trailingPegRatio": null
   }

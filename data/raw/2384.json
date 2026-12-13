@@ -1,7 +1,7 @@
 {
   "ticker": "2384",
   "japanese_ticker": "2384.T",
-  "fetch_date": "2026-12-12T12:10:47.850973",
+  "fetch_date": "2026-12-13T10:00:50.513636",
   "financials": {
     "Tax Effect Of Unusual Items": {
       "2025-12-31 00:00:00": -243133000.0,
@@ -1072,7 +1072,7 @@
     "netIncomeToCommon": 15909000192,
     "trailingEps": 501.56,
     "forwardEps": 282.0,
-    "pegRatio": 0.86,
+    "pegRatio": 0.83,
     "lastSplitFactor": "3:1",
     "lastSplitDate": 1401235200,
     "enterpriseToRevenue": 0.587,
@@ -1116,12 +1116,14 @@
     "triggerable": false,
     "customPriceAlertConfidence": "LOW",
     "exchange": "JPX",
+    "hasPrePostMarketData": false,
+    "firstTradeDateMilliseconds": 1266796800000,
     "regularMarketChange": -170.0,
     "regularMarketChangePercent": -2.9010239,
     "regularMarketPrice": 5690.0,
     "regularMarketDayRange": "5660.0 - 5870.0",
-    "hasPrePostMarketData": false,
-    "firstTradeDateMilliseconds": 1266796800000,
+    "averageAnalystRating": "1.5 - Strong Buy",
+    "cryptoTradeable": false,
     "fullExchangeName": "Tokyo",
     "averageDailyVolume3Month": 107684,
     "fiftyTwoWeekLowChange": 2065.0,
@@ -1142,8 +1144,6 @@
     "sourceInterval": 15,
     "exchangeDataDelayedBy": 20,
     "marketState": "CLOSED",
-    "shortName": "SBS HOLDINGS INC",
-    "longName": "SBS Holdings, Inc.",
     "corporateActions": [
       {
         "header": "Dividend",
@@ -1162,8 +1162,8 @@
     "gmtOffSetMilliseconds": 32400000,
     "market": "jp_market",
     "esgPopulated": false,
-    "averageAnalystRating": "1.5 - Strong Buy",
-    "cryptoTradeable": false,
+    "shortName": "SBS HOLDINGS INC",
+    "longName": "SBS Holdings, Inc.",
     "isCMEFuture": false,
     "trailingPegRatio": null
   }

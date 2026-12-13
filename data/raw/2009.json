@@ -1,7 +1,7 @@
 {
   "ticker": "2009",
   "japanese_ticker": "2009.T",
-  "fetch_date": "2026-12-12T12:07:06.900220",
+  "fetch_date": "2026-12-13T09:57:09.380655",
   "financials": {
     "Tax Effect Of Unusual Items": {
       "2025-12-31 00:00:00": 15505396.0,
@@ -1038,7 +1038,7 @@
     "earningsQuarterlyGrowth": 0.531,
     "netIncomeToCommon": 1198000000,
     "trailingEps": 51.46,
-    "pegRatio": 3.39,
+    "pegRatio": 3.4,
     "enterpriseToRevenue": 0.807,
     "enterpriseToEbitda": 9.829,
     "52WeekChange": 0.11727846,
@@ -1073,17 +1073,6 @@
     "quoteSourceName": "Delayed Quote",
     "triggerable": false,
     "customPriceAlertConfidence": "LOW",
-    "exchange": "JPX",
-    "cryptoTradeable": false,
-    "hasPrePostMarketData": false,
-    "firstTradeDateMilliseconds": 978566400000,
-    "regularMarketTime": 1796970600,
-    "messageBoardId": "finmb_883023",
-    "exchangeTimezoneName": "Asia/Tokyo",
-    "exchangeTimezoneShortName": "JST",
-    "gmtOffSetMilliseconds": 32400000,
-    "market": "jp_market",
-    "esgPopulated": false,
     "corporateActions": [
       {
         "header": "Dividend",
@@ -1095,9 +1084,16 @@
         }
       }
     ],
-    "shortName": "TORIGOE CO LTD (THE)",
-    "longName": "The Torigoe Co., Ltd.",
-    "marketState": "CLOSED",
+    "regularMarketTime": 1796970600,
+    "exchange": "JPX",
+    "messageBoardId": "finmb_883023",
+    "exchangeTimezoneName": "Asia/Tokyo",
+    "exchangeTimezoneShortName": "JST",
+    "gmtOffSetMilliseconds": 32400000,
+    "market": "jp_market",
+    "esgPopulated": false,
+    "hasPrePostMarketData": false,
+    "firstTradeDateMilliseconds": 978566400000,
     "regularMarketChange": 3.0,
     "regularMarketChangePercent": 0.24096386,
     "regularMarketPrice": 1248.0,
@@ -1114,12 +1110,16 @@
     "earningsTimestampEnd": 1754978400,
     "isEarningsDateEstimate": true,
     "epsTrailingTwelveMonths": 51.46,
+    "marketState": "CLOSED",
     "fiftyDayAverageChange": 63.30005,
     "fiftyDayAverageChangePercent": 0.05343129,
     "twoHundredDayAverageChange": 135.32495,
     "twoHundredDayAverageChangePercent": 0.121621266,
     "sourceInterval": 15,
     "exchangeDataDelayedBy": 20,
+    "cryptoTradeable": false,
+    "shortName": "TORIGOE CO LTD (THE)",
+    "longName": "The Torigoe Co., Ltd.",
     "isCMEFuture": false,
     "trailingPegRatio": null
   }

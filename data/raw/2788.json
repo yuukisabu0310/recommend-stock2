@@ -1,7 +1,7 @@
 {
   "ticker": "2788",
   "japanese_ticker": "2788.T",
-  "fetch_date": "2026-12-12T12:14:48.925781",
+  "fetch_date": "2026-12-13T10:04:49.602511",
   "financials": {
     "Tax Effect Of Unusual Items": {
       "2025-12-31 00:00:00": 72784847.9,
@@ -1056,31 +1056,8 @@
     "quoteSourceName": "Delayed Quote",
     "triggerable": false,
     "customPriceAlertConfidence": "LOW",
-    "exchange": "JPX",
-    "cryptoTradeable": false,
     "hasPrePostMarketData": false,
     "firstTradeDateMilliseconds": 1070236800000,
-    "regularMarketTime": 1796970600,
-    "messageBoardId": "finmb_9850062",
-    "exchangeTimezoneName": "Asia/Tokyo",
-    "exchangeTimezoneShortName": "JST",
-    "gmtOffSetMilliseconds": 32400000,
-    "market": "jp_market",
-    "esgPopulated": false,
-    "corporateActions": [
-      {
-        "header": "Dividend",
-        "message": "2788.T announced a cash dividend of JPY 15.00 with an ex-date of Dec. 29, 2026",
-        "meta": {
-          "eventType": "DIVIDEND",
-          "dateEpochMs": 1798470000000,
-          "amount": "15.00"
-        }
-      }
-    ],
-    "shortName": "APPLE INTERNATIONAL CO LTD",
-    "longName": "Apple International Co., Ltd.",
-    "marketState": "CLOSED",
     "regularMarketChange": -5.0,
     "regularMarketChangePercent": -1.3513514,
     "regularMarketPrice": 365.0,
@@ -1096,6 +1073,28 @@
     "earningsTimestampStart": 1754546400,
     "earningsTimestampEnd": 1754978400,
     "isEarningsDateEstimate": true,
+    "marketState": "CLOSED",
+    "corporateActions": [
+      {
+        "header": "Dividend",
+        "message": "2788.T announced a cash dividend of JPY 15.00 with an ex-date of Dec. 29, 2026",
+        "meta": {
+          "eventType": "DIVIDEND",
+          "dateEpochMs": 1798470000000,
+          "amount": "15.00"
+        }
+      }
+    ],
+    "regularMarketTime": 1796970600,
+    "exchange": "JPX",
+    "messageBoardId": "finmb_9850062",
+    "exchangeTimezoneName": "Asia/Tokyo",
+    "exchangeTimezoneShortName": "JST",
+    "gmtOffSetMilliseconds": 32400000,
+    "market": "jp_market",
+    "esgPopulated": false,
+    "shortName": "APPLE INTERNATIONAL CO LTD",
+    "longName": "Apple International Co., Ltd.",
     "epsTrailingTwelveMonths": 94.95,
     "fiftyDayAverageChange": -12.980011,
     "fiftyDayAverageChangePercent": -0.03434047,
@@ -1103,6 +1102,7 @@
     "twoHundredDayAverageChangePercent": -0.025419174,
     "sourceInterval": 15,
     "exchangeDataDelayedBy": 20,
+    "cryptoTradeable": false,
     "isCMEFuture": false,
     "trailingPegRatio": null
   }

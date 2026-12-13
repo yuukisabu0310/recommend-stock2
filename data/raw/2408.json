@@ -1,7 +1,7 @@
 {
   "ticker": "2408",
   "japanese_ticker": "2408.T",
-  "fetch_date": "2026-12-12T12:11:03.027806",
+  "fetch_date": "2026-12-13T10:01:04.526407",
   "financials": {
     "Tax Effect Of Unusual Items": {
       "2025-12-31 00:00:00": -386910.0,
@@ -1120,13 +1120,27 @@
     "quoteSourceName": "Delayed Quote",
     "triggerable": false,
     "customPriceAlertConfidence": "LOW",
+    "corporateActions": [
+      {
+        "header": "Dividend",
+        "message": "2408.T announced a cash dividend of JPY 19.00 with an ex-date of Dec. 17, 2026",
+        "meta": {
+          "eventType": "DIVIDEND",
+          "dateEpochMs": 1797433200000,
+          "amount": "19.00"
+        }
+      }
+    ],
+    "regularMarketTime": 1796970600,
     "exchange": "JPX",
-    "marketState": "CLOSED",
-    "firstTradeDateMilliseconds": 1093478400000,
+    "messageBoardId": "finmb_11071985",
+    "exchangeTimezoneName": "Asia/Tokyo",
+    "exchangeTimezoneShortName": "JST",
+    "gmtOffSetMilliseconds": 32400000,
+    "market": "jp_market",
+    "esgPopulated": false,
     "hasPrePostMarketData": false,
-    "shortName": "KG INTELLIGENCE CO LTD",
-    "longName": "KG Intelligence CO., LTD.",
-    "cryptoTradeable": false,
+    "firstTradeDateMilliseconds": 1093478400000,
     "regularMarketChange": 6.0,
     "regularMarketChangePercent": 0.729927,
     "regularMarketPrice": 828.0,
@@ -1139,6 +1153,8 @@
     "fiftyTwoWeekHighChange": -121.0,
     "fiftyTwoWeekHighChangePercent": -0.12750264,
     "fiftyTwoWeekChangePercent": 16.949154,
+    "marketState": "CLOSED",
+    "longName": "KG Intelligence CO., LTD.",
     "earningsTimestampStart": 1751869800,
     "earningsTimestampEnd": 1752215400,
     "isEarningsDateEstimate": true,
@@ -1149,24 +1165,8 @@
     "twoHundredDayAverageChangePercent": 0.022961056,
     "sourceInterval": 15,
     "exchangeDataDelayedBy": 20,
-    "regularMarketTime": 1796970600,
-    "messageBoardId": "finmb_11071985",
-    "exchangeTimezoneName": "Asia/Tokyo",
-    "exchangeTimezoneShortName": "JST",
-    "gmtOffSetMilliseconds": 32400000,
-    "market": "jp_market",
-    "esgPopulated": false,
-    "corporateActions": [
-      {
-        "header": "Dividend",
-        "message": "2408.T announced a cash dividend of JPY 19.00 with an ex-date of Dec. 17, 2026",
-        "meta": {
-          "eventType": "DIVIDEND",
-          "dateEpochMs": 1797433200000,
-          "amount": "19.00"
-        }
-      }
-    ],
+    "cryptoTradeable": false,
+    "shortName": "KG INTELLIGENCE CO LTD",
     "isCMEFuture": false,
     "trailingPegRatio": null
   }

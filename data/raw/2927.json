@@ -1,7 +1,7 @@
 {
   "ticker": "2927",
   "japanese_ticker": "2927.T",
-  "fetch_date": "2026-12-12T12:16:25.684216",
+  "fetch_date": "2026-12-13T10:06:27.089744",
   "financials": {
     "Tax Effect Of Unusual Items": {
       "2025-08-31 00:00:00": -53785494.0,
@@ -1056,7 +1056,8 @@
     "triggerable": false,
     "customPriceAlertConfidence": "LOW",
     "exchange": "JPX",
-    "cryptoTradeable": false,
+    "hasPrePostMarketData": false,
+    "firstTradeDateMilliseconds": 1109808000000,
     "regularMarketChange": -1.0,
     "regularMarketChangePercent": -0.11848342,
     "regularMarketPrice": 843.0,
@@ -1079,19 +1080,18 @@
     "twoHundredDayAverageChangePercent": -0.019037407,
     "sourceInterval": 15,
     "exchangeDataDelayedBy": 20,
-    "shortName": "AFC-HD AMS LIFE SCIENCE CO LTD",
+    "cryptoTradeable": false,
+    "marketState": "CLOSED",
     "longName": "AFC-HD AMS Life Science Co., Ltd.",
+    "shortName": "AFC-HD AMS LIFE SCIENCE CO LTD",
     "corporateActions": [],
     "regularMarketTime": 1796970600,
-    "marketState": "CLOSED",
     "messageBoardId": "finmb_20702650",
     "exchangeTimezoneName": "Asia/Tokyo",
     "exchangeTimezoneShortName": "JST",
     "gmtOffSetMilliseconds": 32400000,
     "market": "jp_market",
     "esgPopulated": false,
-    "hasPrePostMarketData": false,
-    "firstTradeDateMilliseconds": 1109808000000,
     "isCMEFuture": false,
     "trailingPegRatio": null
   }

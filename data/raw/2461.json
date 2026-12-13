@@ -1,7 +1,7 @@
 {
   "ticker": "2461",
   "japanese_ticker": "2461.T",
-  "fetch_date": "2026-12-12T12:11:41.456674",
+  "fetch_date": "2026-12-13T10:01:41.925402",
   "financials": {
     "Tax Effect Of Unusual Items": {
       "2025-12-31 00:00:00": -8426220.0,
@@ -1066,7 +1066,19 @@
     "quoteSourceName": "Delayed Quote",
     "triggerable": false,
     "customPriceAlertConfidence": "LOW",
-    "exchange": "JPX",
+    "shortName": "FAN COMMUNICATIONS INC",
+    "longName": "FAN Communications, Inc.",
+    "marketState": "CLOSED",
+    "fiftyDayAverageChange": -23.140015,
+    "fiftyDayAverageChangePercent": -0.06407491,
+    "twoHundredDayAverageChange": -67.78,
+    "twoHundredDayAverageChangePercent": -0.16703632,
+    "sourceInterval": 15,
+    "exchangeDataDelayedBy": 20,
+    "prevName": "F@N Communications, Inc.",
+    "nameChangeDate": "2026-12-12",
+    "cryptoTradeable": false,
+    "hasPrePostMarketData": false,
     "firstTradeDateMilliseconds": 1133308800000,
     "regularMarketChange": -1.0,
     "regularMarketChangePercent": -0.29498523,
@@ -1085,14 +1097,6 @@
     "isEarningsDateEstimate": true,
     "epsTrailingTwelveMonths": 9.47,
     "epsForward": 15.1,
-    "fiftyDayAverageChange": -23.140015,
-    "fiftyDayAverageChangePercent": -0.06407491,
-    "twoHundredDayAverageChange": -67.78,
-    "twoHundredDayAverageChangePercent": -0.16703632,
-    "sourceInterval": 15,
-    "exchangeDataDelayedBy": 20,
-    "prevName": "F@N Communications, Inc.",
-    "nameChangeDate": "2026-12-11",
     "corporateActions": [
       {
         "header": "Dividend",
@@ -1105,17 +1109,13 @@
       }
     ],
     "regularMarketTime": 1796970600,
+    "exchange": "JPX",
     "messageBoardId": "finmb_24526940",
     "exchangeTimezoneName": "Asia/Tokyo",
     "exchangeTimezoneShortName": "JST",
     "gmtOffSetMilliseconds": 32400000,
     "market": "jp_market",
     "esgPopulated": false,
-    "shortName": "FAN COMMUNICATIONS INC",
-    "longName": "FAN Communications, Inc.",
-    "marketState": "CLOSED",
-    "cryptoTradeable": false,
-    "hasPrePostMarketData": false,
     "isCMEFuture": false,
     "trailingPegRatio": null
   }

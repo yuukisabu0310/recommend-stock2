@@ -1,7 +1,7 @@
 {
   "ticker": "2300",
   "japanese_ticker": "2300.T",
-  "fetch_date": "2026-12-12T12:09:32.005303",
+  "fetch_date": "2026-12-13T09:59:36.592001",
   "financials": {
     "Tax Effect Of Unusual Items": {
       "2026-02-28 00:00:00": -2586800.0,
@@ -1309,7 +1309,8 @@
     "triggerable": false,
     "customPriceAlertConfidence": "LOW",
     "exchange": "JPX",
-    "cryptoTradeable": false,
+    "shortName": "KYOKUTO CO LTD",
+    "longName": "Kyokuto Co., Ltd.",
     "regularMarketChange": -1.0,
     "regularMarketChangePercent": -0.19723865,
     "regularMarketPrice": 506.0,
@@ -1332,19 +1333,18 @@
     "twoHundredDayAverageChangePercent": 0.011474013,
     "sourceInterval": 15,
     "exchangeDataDelayedBy": 20,
-    "shortName": "KYOKUTO CO LTD",
-    "longName": "Kyokuto Co., Ltd.",
+    "cryptoTradeable": false,
     "corporateActions": [],
     "regularMarketTime": 1796970600,
-    "marketState": "CLOSED",
     "messageBoardId": "finmb_10580355",
     "exchangeTimezoneName": "Asia/Tokyo",
+    "hasPrePostMarketData": false,
+    "firstTradeDateMilliseconds": 1019692800000,
+    "marketState": "CLOSED",
     "exchangeTimezoneShortName": "JST",
     "gmtOffSetMilliseconds": 32400000,
     "market": "jp_market",
     "esgPopulated": false,
-    "hasPrePostMarketData": false,
-    "firstTradeDateMilliseconds": 1019692800000,
     "isCMEFuture": false,
     "trailingPegRatio": null
   }

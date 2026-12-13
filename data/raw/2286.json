@@ -1,7 +1,7 @@
 {
   "ticker": "2286",
   "japanese_ticker": "2286.T",
-  "fetch_date": "2026-12-12T12:09:19.381575",
+  "fetch_date": "2026-12-13T09:59:23.693990",
   "financials": {
     "Tax Effect Of Unusual Items": {
       "2026-03-31 00:00:00": 4940000.0,
@@ -1202,7 +1202,7 @@
     "earningsQuarterlyGrowth": 0.005,
     "netIncomeToCommon": 859000000,
     "trailingEps": 103.31,
-    "pegRatio": 1.69,
+    "pegRatio": 1.68,
     "lastSplitFactor": "1:10",
     "lastSplitDate": 1475020800,
     "enterpriseToRevenue": 0.348,
@@ -1243,11 +1243,8 @@
     "customPriceAlertConfidence": "LOW",
     "exchange": "JPX",
     "marketState": "CLOSED",
-    "firstTradeDateMilliseconds": 978307200000,
     "hasPrePostMarketData": false,
-    "shortName": "HAYASHIKANE SANGYO CO",
-    "longName": "Hayashikane Sangyo Co.,Ltd.",
-    "cryptoTradeable": false,
+    "firstTradeDateMilliseconds": 978307200000,
     "regularMarketChange": -9.0,
     "regularMarketChangePercent": -0.94936705,
     "regularMarketPrice": 939.0,
@@ -1270,7 +1267,9 @@
     "twoHundredDayAverageChangePercent": 0.050153464,
     "sourceInterval": 15,
     "exchangeDataDelayedBy": 20,
-    "regularMarketTime": 1796970600,
+    "cryptoTradeable": false,
+    "shortName": "HAYASHIKANE SANGYO CO",
+    "longName": "Hayashikane Sangyo Co.,Ltd.",
     "messageBoardId": "finmb_881099",
     "exchangeTimezoneName": "Asia/Tokyo",
     "exchangeTimezoneShortName": "JST",
@@ -1278,6 +1277,7 @@
     "market": "jp_market",
     "esgPopulated": false,
     "corporateActions": [],
+    "regularMarketTime": 1796970600,
     "isCMEFuture": false,
     "trailingPegRatio": null
   }

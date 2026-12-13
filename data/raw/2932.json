@@ -1,7 +1,7 @@
 {
   "ticker": "2932",
   "japanese_ticker": "2932.T",
-  "fetch_date": "2026-12-12T12:16:33.327167",
+  "fetch_date": "2026-12-13T10:06:34.806252",
   "financials": {
     "Tax Effect Of Unusual Items": {
       "2025-12-31 00:00:00": 135864000.0,
@@ -1227,7 +1227,7 @@
     "netIncomeToCommon": 1830000000,
     "trailingEps": 100.24,
     "forwardEps": 335.6,
-    "pegRatio": 1.52,
+    "pegRatio": 1.54,
     "lastSplitFactor": "3:1",
     "lastSplitDate": 1735257600,
     "enterpriseToRevenue": 0.479,
@@ -1264,7 +1264,34 @@
     "quoteSourceName": "Delayed Quote",
     "triggerable": false,
     "customPriceAlertConfidence": "LOW",
-    "exchange": "JPX",
+    "shortName": "STI FOODS HLDGS INC",
+    "longName": "STI Foods Holdings,Inc.",
+    "corporateActions": [
+      {
+        "header": "Dividend",
+        "message": "2932.T announced a cash dividend of JPY 20.00 with an ex-date of Dec. 29, 2026",
+        "meta": {
+          "eventType": "DIVIDEND",
+          "dateEpochMs": 1798470000000,
+          "amount": "20.00"
+        }
+      }
+    ],
+    "regularMarketTime": 1796970600,
+    "marketState": "CLOSED",
+    "earningsTimestampStart": 1754460000,
+    "earningsTimestampEnd": 1754892000,
+    "isEarningsDateEstimate": true,
+    "epsTrailingTwelveMonths": 100.24,
+    "epsForward": 335.6,
+    "fiftyDayAverageChange": 15.119995,
+    "fiftyDayAverageChangePercent": 0.01333474,
+    "twoHundredDayAverageChange": 23.214966,
+    "twoHundredDayAverageChangePercent": 0.020621136,
+    "sourceInterval": 15,
+    "exchangeDataDelayedBy": 20,
+    "cryptoTradeable": false,
+    "hasPrePostMarketData": false,
     "firstTradeDateMilliseconds": 1600992000000,
     "regularMarketChange": 9.0,
     "regularMarketChangePercent": 0.78947365,
@@ -1278,40 +1305,13 @@
     "fiftyTwoWeekHighChange": -174.0,
     "fiftyTwoWeekHighChangePercent": -0.13151927,
     "fiftyTwoWeekChangePercent": -9.882355,
-    "earningsTimestampStart": 1754460000,
-    "earningsTimestampEnd": 1754892000,
-    "isEarningsDateEstimate": true,
-    "epsTrailingTwelveMonths": 100.24,
-    "epsForward": 335.6,
-    "fiftyDayAverageChange": 15.119995,
-    "fiftyDayAverageChangePercent": 0.01333474,
-    "twoHundredDayAverageChange": 23.214966,
-    "twoHundredDayAverageChangePercent": 0.020621136,
-    "sourceInterval": 15,
-    "exchangeDataDelayedBy": 20,
-    "corporateActions": [
-      {
-        "header": "Dividend",
-        "message": "2932.T announced a cash dividend of JPY 20.00 with an ex-date of Dec. 29, 2026",
-        "meta": {
-          "eventType": "DIVIDEND",
-          "dateEpochMs": 1798470000000,
-          "amount": "20.00"
-        }
-      }
-    ],
-    "regularMarketTime": 1796970600,
+    "exchange": "JPX",
     "messageBoardId": "finmb_684524649",
     "exchangeTimezoneName": "Asia/Tokyo",
     "exchangeTimezoneShortName": "JST",
     "gmtOffSetMilliseconds": 32400000,
     "market": "jp_market",
     "esgPopulated": false,
-    "shortName": "STI FOODS HLDGS INC",
-    "longName": "STI Foods Holdings,Inc.",
-    "marketState": "CLOSED",
-    "cryptoTradeable": false,
-    "hasPrePostMarketData": false,
     "isCMEFuture": false,
     "trailingPegRatio": null
   }

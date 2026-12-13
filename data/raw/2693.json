@@ -1,7 +1,7 @@
 {
   "ticker": "2693",
   "japanese_ticker": "2693.T",
-  "fetch_date": "2026-12-12T12:13:39.760555",
+  "fetch_date": "2026-12-13T10:03:39.806705",
   "financials": {
     "Tax Effect Of Unusual Items": {
       "2025-12-31 00:00:00": 49282748.8,
@@ -1136,7 +1136,7 @@
     "earningsQuarterlyGrowth": -0.406,
     "netIncomeToCommon": 218000000,
     "trailingEps": 18.82,
-    "pegRatio": 77.61,
+    "pegRatio": 76.78,
     "enterpriseToRevenue": 0.034,
     "enterpriseToEbitda": 1.641,
     "52WeekChange": 0.16317987,
@@ -1171,13 +1171,17 @@
     "quoteSourceName": "Delayed Quote",
     "triggerable": false,
     "customPriceAlertConfidence": "LOW",
-    "exchange": "JPX",
-    "marketState": "CLOSED",
-    "firstTradeDateMilliseconds": 984441600000,
-    "hasPrePostMarketData": false,
-    "shortName": "YKT CORPORATION",
-    "longName": "YKT Corporation",
-    "cryptoTradeable": false,
+    "corporateActions": [
+      {
+        "header": "Dividend",
+        "message": "2693.T announced a cash dividend of JPY 5.00 with an ex-date of Dec. 29, 2026",
+        "meta": {
+          "eventType": "DIVIDEND",
+          "dateEpochMs": 1798470000000,
+          "amount": "5.00"
+        }
+      }
+    ],
     "regularMarketChange": -3.0,
     "regularMarketChangePercent": -1.0676156,
     "regularMarketPrice": 278.0,
@@ -1194,30 +1198,26 @@
     "earningsTimestampEnd": 1754287200,
     "isEarningsDateEstimate": true,
     "epsTrailingTwelveMonths": 18.82,
-    "fiftyDayAverageChange": 12.519989,
-    "fiftyDayAverageChangePercent": 0.047159817,
-    "twoHundredDayAverageChange": -18.290009,
-    "twoHundredDayAverageChangePercent": -0.06173009,
-    "sourceInterval": 15,
-    "exchangeDataDelayedBy": 20,
     "regularMarketTime": 1796970600,
+    "exchange": "JPX",
     "messageBoardId": "finmb_8952993",
     "exchangeTimezoneName": "Asia/Tokyo",
     "exchangeTimezoneShortName": "JST",
     "gmtOffSetMilliseconds": 32400000,
     "market": "jp_market",
     "esgPopulated": false,
-    "corporateActions": [
-      {
-        "header": "Dividend",
-        "message": "2693.T announced a cash dividend of JPY 5.00 with an ex-date of Dec. 29, 2026",
-        "meta": {
-          "eventType": "DIVIDEND",
-          "dateEpochMs": 1798470000000,
-          "amount": "5.00"
-        }
-      }
-    ],
+    "shortName": "YKT CORPORATION",
+    "longName": "YKT Corporation",
+    "fiftyDayAverageChange": 12.519989,
+    "fiftyDayAverageChangePercent": 0.047159817,
+    "twoHundredDayAverageChange": -18.290009,
+    "twoHundredDayAverageChangePercent": -0.06173009,
+    "sourceInterval": 15,
+    "exchangeDataDelayedBy": 20,
+    "cryptoTradeable": false,
+    "hasPrePostMarketData": false,
+    "firstTradeDateMilliseconds": 984441600000,
+    "marketState": "CLOSED",
     "isCMEFuture": false,
     "trailingPegRatio": null
   }

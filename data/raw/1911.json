@@ -1,7 +1,7 @@
 {
   "ticker": "1911",
   "japanese_ticker": "1911.T",
-  "fetch_date": "2026-12-12T12:05:43.582023",
+  "fetch_date": "2026-12-13T09:55:44.087507",
   "financials": {
     "Tax Effect Of Unusual Items": {
       "2025-12-31 00:00:00": 2302368000.0,
@@ -1261,7 +1261,7 @@
     "netIncomeToCommon": 75984003072,
     "trailingEps": 126.07,
     "forwardEps": 626.28,
-    "pegRatio": 0.37,
+    "pegRatio": 0.36,
     "lastSplitFactor": "3:1",
     "lastSplitDate": 1750982400,
     "enterpriseToRevenue": 0.866,
@@ -1305,11 +1305,14 @@
     "triggerable": false,
     "customPriceAlertConfidence": "LOW",
     "exchange": "JPX",
-    "marketState": "CLOSED",
+    "hasPrePostMarketData": false,
+    "firstTradeDateMilliseconds": 978566400000,
     "regularMarketChange": -16.0,
     "regularMarketChangePercent": -1.4585233,
     "regularMarketPrice": 1081.0,
     "regularMarketDayRange": "1080.5 - 1098.5",
+    "averageAnalystRating": "2.4 - Buy",
+    "cryptoTradeable": false,
     "fullExchangeName": "Tokyo",
     "averageDailyVolume3Month": 5681294,
     "fiftyTwoWeekLowChange": 11.5,
@@ -1332,8 +1335,7 @@
     "twoHundredDayAverageChangePercent": -0.17907202,
     "sourceInterval": 15,
     "exchangeDataDelayedBy": 20,
-    "averageAnalystRating": "2.4 - Buy",
-    "cryptoTradeable": false,
+    "marketState": "CLOSED",
     "corporateActions": [
       {
         "header": "Dividend",
@@ -1346,7 +1348,6 @@
       }
     ],
     "regularMarketTime": 1796970600,
-    "longName": "Sumitomo Forestry Co., Ltd.",
     "messageBoardId": "finmb_877185",
     "exchangeTimezoneName": "Asia/Tokyo",
     "exchangeTimezoneShortName": "JST",
@@ -1354,8 +1355,7 @@
     "market": "jp_market",
     "esgPopulated": false,
     "shortName": "SUMITOMO FORESTRY CO",
-    "hasPrePostMarketData": false,
-    "firstTradeDateMilliseconds": 978566400000,
+    "longName": "Sumitomo Forestry Co., Ltd.",
     "isCMEFuture": false,
     "trailingPegRatio": null
   }

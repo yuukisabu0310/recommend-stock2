@@ -1,7 +1,7 @@
 {
   "ticker": "3028",
   "japanese_ticker": "3028.T",
-  "fetch_date": "2026-12-12T12:17:35.805051",
+  "fetch_date": "2026-12-13T10:07:37.365378",
   "financials": {
     "Tax Effect Of Unusual Items": {
       "2026-06-30 00:00:00": -232720500.0,
@@ -1120,7 +1120,7 @@
     "netIncomeToCommon": 7219999744,
     "trailingEps": 187.29,
     "forwardEps": 128.4,
-    "pegRatio": 1.16,
+    "pegRatio": 1.17,
     "enterpriseToRevenue": 0.368,
     "enterpriseToEbitda": 6.42,
     "52WeekChange": 0.15401113,
@@ -1157,9 +1157,6 @@
     "triggerable": false,
     "customPriceAlertConfidence": "LOW",
     "exchange": "JPX",
-    "hasPrePostMarketData": false,
-    "firstTradeDateMilliseconds": 1143158400000,
-    "marketState": "CLOSED",
     "corporateActions": [
       {
         "header": "Dividend",
@@ -1178,16 +1175,9 @@
     "gmtOffSetMilliseconds": 32400000,
     "market": "jp_market",
     "esgPopulated": false,
+    "marketState": "CLOSED",
     "shortName": "ALPEN CO LTD",
     "longName": "Alpen Co.,Ltd.",
-    "fiftyDayAverageChange": 187.41992,
-    "fiftyDayAverageChangePercent": 0.07489068,
-    "twoHundredDayAverageChange": 462.91992,
-    "twoHundredDayAverageChangePercent": 0.20785958,
-    "sourceInterval": 15,
-    "exchangeDataDelayedBy": 20,
-    "averageAnalystRating": "0.0 - Strong Buy",
-    "cryptoTradeable": false,
     "regularMarketChange": 14.0,
     "regularMarketChangePercent": 0.5231689,
     "regularMarketPrice": 2690.0,
@@ -1205,6 +1195,16 @@
     "isEarningsDateEstimate": true,
     "epsTrailingTwelveMonths": 187.29,
     "epsForward": 128.4,
+    "fiftyDayAverageChange": 187.41992,
+    "fiftyDayAverageChangePercent": 0.07489068,
+    "twoHundredDayAverageChange": 462.91992,
+    "twoHundredDayAverageChangePercent": 0.20785958,
+    "sourceInterval": 15,
+    "exchangeDataDelayedBy": 20,
+    "averageAnalystRating": "0.0 - Strong Buy",
+    "hasPrePostMarketData": false,
+    "firstTradeDateMilliseconds": 1143158400000,
+    "cryptoTradeable": false,
     "isCMEFuture": false,
     "trailingPegRatio": null
   }

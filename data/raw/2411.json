@@ -1,7 +1,7 @@
 {
   "ticker": "2411",
   "japanese_ticker": "2411.T",
-  "fetch_date": "2026-12-12T12:11:06.475069",
+  "fetch_date": "2026-12-13T10:01:08.055918",
   "financials": {
     "Tax Effect Of Unusual Items": {
       "2026-03-31 00:00:00": 359459.459459,
@@ -1144,19 +1144,19 @@
     "quoteSourceName": "Delayed Quote",
     "triggerable": false,
     "customPriceAlertConfidence": "LOW",
-    "cryptoTradeable": false,
+    "exchange": "JPX",
     "corporateActions": [],
     "regularMarketTime": 1796970226,
-    "exchange": "JPX",
+    "shortName": "GENDAI AGENCY INC",
+    "longName": "Gendai Agency Inc.",
+    "marketState": "CLOSED",
     "messageBoardId": "finmb_11353901",
     "exchangeTimezoneName": "Asia/Tokyo",
     "exchangeTimezoneShortName": "JST",
     "gmtOffSetMilliseconds": 32400000,
     "market": "jp_market",
     "esgPopulated": false,
-    "marketState": "CLOSED",
-    "shortName": "GENDAI AGENCY INC",
-    "longName": "Gendai Agency Inc.",
+    "hasPrePostMarketData": false,
     "firstTradeDateMilliseconds": 1095292800000,
     "regularMarketChange": 1.0,
     "regularMarketChangePercent": 0.22883295,
@@ -1180,7 +1180,7 @@
     "twoHundredDayAverageChangePercent": -0.047152855,
     "sourceInterval": 15,
     "exchangeDataDelayedBy": 20,
-    "hasPrePostMarketData": false,
+    "cryptoTradeable": false,
     "isCMEFuture": false,
     "trailingPegRatio": null
   }

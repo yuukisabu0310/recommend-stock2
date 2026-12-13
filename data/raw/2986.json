@@ -1,7 +1,7 @@
 {
   "ticker": "2986",
   "japanese_ticker": "2986.T",
-  "fetch_date": "2026-12-12T12:17:06.450149",
+  "fetch_date": "2026-12-13T10:07:06.570828",
   "financials": {
     "Tax Effect Of Unusual Items": {
       "2025-12-31 00:00:00": -18550899.031443,
@@ -1113,7 +1113,7 @@
     "earningsQuarterlyGrowth": -0.838,
     "netIncomeToCommon": 3892999936,
     "trailingEps": 174.78,
-    "pegRatio": 3.26,
+    "pegRatio": 3.16,
     "lastSplitFactor": "3:1",
     "lastSplitDate": 1782691200,
     "enterpriseToRevenue": 2.706,
@@ -1163,8 +1163,6 @@
       }
     ],
     "regularMarketTime": 1796970600,
-    "shortName": "LA HOLDINGS CO LTD",
-    "longName": "LA Holdings Co., Ltd.",
     "messageBoardId": "finmb_27146618",
     "exchangeTimezoneName": "Asia/Tokyo",
     "exchangeTimezoneShortName": "JST",
@@ -1172,8 +1170,8 @@
     "market": "jp_market",
     "esgPopulated": false,
     "marketState": "CLOSED",
-    "hasPrePostMarketData": false,
-    "firstTradeDateMilliseconds": 1593561600000,
+    "shortName": "LA HOLDINGS CO LTD",
+    "longName": "LA Holdings Co., Ltd.",
     "regularMarketChange": -76.0,
     "regularMarketChangePercent": -3.1262856,
     "regularMarketPrice": 2355.0,
@@ -1196,6 +1194,8 @@
     "twoHundredDayAverageChangePercent": -0.1681409,
     "sourceInterval": 15,
     "exchangeDataDelayedBy": 20,
+    "hasPrePostMarketData": false,
+    "firstTradeDateMilliseconds": 1593561600000,
     "cryptoTradeable": false,
     "isCMEFuture": false,
     "trailingPegRatio": null

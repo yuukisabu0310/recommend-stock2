@@ -1,7 +1,7 @@
 {
   "ticker": "2698",
   "japanese_ticker": "2698.T",
-  "fetch_date": "2026-12-12T12:13:45.262239",
+  "fetch_date": "2026-12-13T10:03:45.330612",
   "financials": {
     "Tax Effect Of Unusual Items": {
       "2026-02-28 00:00:00": -195200000.0,
@@ -940,7 +940,7 @@
     "earningsQuarterlyGrowth": -0.785,
     "netIncomeToCommon": 201000000,
     "trailingEps": 12.55,
-    "pegRatio": 35.02,
+    "pegRatio": 35.19,
     "lastSplitFactor": "100:1",
     "lastSplitDate": 1369785600,
     "enterpriseToRevenue": 0.559,
@@ -980,7 +980,10 @@
     "triggerable": false,
     "customPriceAlertConfidence": "LOW",
     "exchange": "JPX",
+    "cryptoTradeable": false,
     "shortName": "CAN DO CO LTD",
+    "longName": "Can Do Co., Ltd.",
+    "marketState": "CLOSED",
     "corporateActions": [],
     "regularMarketTime": 1796970600,
     "messageBoardId": "finmb_5537194",
@@ -989,6 +992,8 @@
     "gmtOffSetMilliseconds": 32400000,
     "market": "jp_market",
     "esgPopulated": false,
+    "hasPrePostMarketData": false,
+    "firstTradeDateMilliseconds": 1070409600000,
     "regularMarketChange": 15.0,
     "regularMarketChangePercent": 0.4909984,
     "regularMarketPrice": 3070.0,
@@ -1011,11 +1016,6 @@
     "twoHundredDayAverageChangePercent": -0.06676293,
     "sourceInterval": 15,
     "exchangeDataDelayedBy": 20,
-    "cryptoTradeable": false,
-    "marketState": "CLOSED",
-    "longName": "Can Do Co., Ltd.",
-    "hasPrePostMarketData": false,
-    "firstTradeDateMilliseconds": 1070409600000,
     "isCMEFuture": false,
     "trailingPegRatio": null
   }

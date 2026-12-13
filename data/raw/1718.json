@@ -1,7 +1,7 @@
 {
   "ticker": "1718",
   "japanese_ticker": "1718.T",
-  "fetch_date": "2026-12-12T12:03:34.371784",
+  "fetch_date": "2026-12-13T09:53:31.755705",
   "financials": {
     "Tax Effect Of Unusual Items": {
       "2025-12-31 00:00:00": 12486210.0,
@@ -1082,10 +1082,11 @@
     "triggerable": false,
     "customPriceAlertConfidence": "LOW",
     "exchange": "JPX",
-    "cryptoTradeable": false,
     "hasPrePostMarketData": false,
     "firstTradeDateMilliseconds": 1067385600000,
-    "regularMarketTime": 1796970600,
+    "marketState": "CLOSED",
+    "shortName": "MIKIKOGYO CO LTD",
+    "longName": "Mikikogyo Co., Ltd.",
     "messageBoardId": "finmb_5663631",
     "exchangeTimezoneName": "Asia/Tokyo",
     "exchangeTimezoneShortName": "JST",
@@ -1103,14 +1104,10 @@
         }
       }
     ],
-    "shortName": "MIKIKOGYO CO LTD",
-    "longName": "Mikikogyo Co., Ltd.",
-    "marketState": "CLOSED",
-    "regularMarketChange": -3.0,
-    "regularMarketChangePercent": -0.14245014,
-    "regularMarketPrice": 2103.0,
+    "regularMarketTime": 1796970600,
     "regularMarketDayRange": "2100.0 - 2120.0",
     "fullExchangeName": "Tokyo",
+    "regularMarketPrice": 2103.0,
     "averageDailyVolume3Month": 3691,
     "fiftyTwoWeekLowChange": 102.0,
     "fiftyTwoWeekLowChangePercent": 0.050974514,
@@ -1128,6 +1125,9 @@
     "twoHundredDayAverageChangePercent": -0.09601326,
     "sourceInterval": 15,
     "exchangeDataDelayedBy": 20,
+    "regularMarketChange": -3.0,
+    "regularMarketChangePercent": -0.14245014,
+    "cryptoTradeable": false,
     "isCMEFuture": false,
     "trailingPegRatio": null
   }

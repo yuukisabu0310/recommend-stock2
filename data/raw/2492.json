@@ -1,7 +1,7 @@
 {
   "ticker": "2492",
   "japanese_ticker": "2492.T",
-  "fetch_date": "2026-12-12T12:12:11.979534",
+  "fetch_date": "2026-12-13T10:02:12.379418",
   "financials": {
     "Tax Effect Of Unusual Items": {
       "2025-12-31 00:00:00": -228343.307778,
@@ -1161,7 +1161,7 @@
     "netIncomeToCommon": 2394018048,
     "trailingEps": 9.52,
     "forwardEps": 7.77,
-    "pegRatio": 4.09,
+    "pegRatio": 3.69,
     "lastSplitFactor": "2:1",
     "lastSplitDate": 1577404800,
     "enterpriseToRevenue": 8.314,
@@ -1206,9 +1206,6 @@
     "quoteSourceName": "Delayed Quote",
     "triggerable": false,
     "customPriceAlertConfidence": "LOW",
-    "exchange": "JPX",
-    "shortName": "INFOMART CORPORATION",
-    "longName": "Infomart Corporation",
     "corporateActions": [
       {
         "header": "Dividend",
@@ -1221,13 +1218,13 @@
       }
     ],
     "regularMarketTime": 1796970600,
+    "exchange": "JPX",
     "messageBoardId": "finmb_27941726",
     "exchangeTimezoneName": "Asia/Tokyo",
     "exchangeTimezoneShortName": "JST",
     "gmtOffSetMilliseconds": 32400000,
     "market": "jp_market",
     "esgPopulated": false,
-    "marketState": "CLOSED",
     "hasPrePostMarketData": false,
     "firstTradeDateMilliseconds": 1154995200000,
     "regularMarketChange": -74.0,
@@ -1248,6 +1245,7 @@
     "isEarningsDateEstimate": true,
     "epsTrailingTwelveMonths": 9.52,
     "epsForward": 7.77,
+    "marketState": "CLOSED",
     "fiftyDayAverageChange": -53.5,
     "fiftyDayAverageChangePercent": -0.07147629,
     "twoHundredDayAverageChange": 142.48499,
@@ -1256,6 +1254,8 @@
     "exchangeDataDelayedBy": 20,
     "averageAnalystRating": "3.5 - Hold",
     "cryptoTradeable": false,
+    "shortName": "INFOMART CORPORATION",
+    "longName": "Infomart Corporation",
     "isCMEFuture": false,
     "trailingPegRatio": null
   }

@@ -1,7 +1,7 @@
 {
   "ticker": "1966",
   "japanese_ticker": "1966.T",
-  "fetch_date": "2026-12-12T12:06:33.978239",
+  "fetch_date": "2026-12-13T09:56:35.609484",
   "financials": {
     "Tax Effect Of Unusual Items": {
       "2026-03-31 00:00:00": 17875788.0,
@@ -1218,11 +1218,13 @@
     "triggerable": false,
     "customPriceAlertConfidence": "LOW",
     "exchange": "JPX",
+    "hasPrePostMarketData": false,
     "firstTradeDateMilliseconds": 955411200000,
     "regularMarketChange": -5.0,
     "regularMarketChangePercent": -0.310559,
     "regularMarketPrice": 1605.0,
     "regularMarketDayRange": "1605.0 - 1617.0",
+    "cryptoTradeable": false,
     "fullExchangeName": "Tokyo",
     "averageDailyVolume3Month": 4738,
     "fiftyTwoWeekLowChange": 120.0,
@@ -1242,6 +1244,7 @@
     "twoHundredDayAverageChangePercent": -0.063981645,
     "sourceInterval": 15,
     "exchangeDataDelayedBy": 20,
+    "marketState": "CLOSED",
     "corporateActions": [],
     "regularMarketTime": 1796970600,
     "messageBoardId": "finmb_5885317",
@@ -1252,9 +1255,6 @@
     "esgPopulated": false,
     "shortName": "TAKADA CORPORATION",
     "longName": "Takada Corporation",
-    "marketState": "CLOSED",
-    "cryptoTradeable": false,
-    "hasPrePostMarketData": false,
     "isCMEFuture": false,
     "trailingPegRatio": null
   }

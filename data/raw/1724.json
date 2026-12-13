@@ -1,7 +1,7 @@
 {
   "ticker": "1724",
   "japanese_ticker": "1724.T",
-  "fetch_date": "2026-12-12T12:03:44.192453",
+  "fetch_date": "2026-12-13T09:53:41.254444",
   "financials": {
     "Tax Effect Of Unusual Items": {
       "2025-12-31 00:00:00": -2142000.0,
@@ -1120,7 +1120,7 @@
     "earningsQuarterlyGrowth": 0.683,
     "netIncomeToCommon": 388000000,
     "trailingEps": 85.64,
-    "pegRatio": 0.59,
+    "pegRatio": 0.6,
     "enterpriseToRevenue": 0.31,
     "enterpriseToEbitda": 4.295,
     "52WeekChange": 0.022889853,
@@ -1155,6 +1155,9 @@
     "quoteSourceName": "Delayed Quote",
     "triggerable": false,
     "customPriceAlertConfidence": "LOW",
+    "marketState": "CLOSED",
+    "shortName": "SYNCLAYER INC",
+    "longName": "Synclayer Inc.",
     "exchange": "JPX",
     "messageBoardId": "finmb_9237269",
     "exchangeTimezoneName": "Asia/Tokyo",
@@ -1174,10 +1177,8 @@
       }
     ],
     "regularMarketTime": 1796970600,
-    "marketState": "CLOSED",
-    "shortName": "SYNCLAYER INC",
-    "longName": "Synclayer Inc.",
-    "cryptoTradeable": false,
+    "hasPrePostMarketData": false,
+    "firstTradeDateMilliseconds": 1045612800000,
     "regularMarketChange": 2.0,
     "regularMarketChangePercent": 0.2805049,
     "regularMarketPrice": 715.0,
@@ -1202,8 +1203,7 @@
     "twoHundredDayAverageChangePercent": 0.006772832,
     "sourceInterval": 15,
     "exchangeDataDelayedBy": 20,
-    "hasPrePostMarketData": false,
-    "firstTradeDateMilliseconds": 1045612800000,
+    "cryptoTradeable": false,
     "isCMEFuture": false,
     "trailingPegRatio": null
   }

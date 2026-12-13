@@ -1,7 +1,7 @@
 {
   "ticker": "2477",
   "japanese_ticker": "2477.T",
-  "fetch_date": "2026-12-12T12:11:53.283623",
+  "fetch_date": "2026-12-13T10:01:53.307344",
   "financials": {
     "Tax Effect Of Unusual Items": {
       "2026-06-30 00:00:00": 0.0,
@@ -714,7 +714,7 @@
     "netIncomeToCommon": 109000000,
     "trailingEps": 179.51,
     "forwardEps": 168.2,
-    "pegRatio": 2.27,
+    "pegRatio": 2.28,
     "lastSplitFactor": "2:1",
     "lastSplitDate": 1435276800,
     "enterpriseToRevenue": 37.295,
@@ -754,32 +754,8 @@
     "triggerable": false,
     "customPriceAlertConfidence": "LOW",
     "exchange": "JPX",
-    "corporateActions": [
-      {
-        "header": "Dividend",
-        "message": "2477.T announced a cash dividend of JPY 20.00 with an ex-date of Dec. 29, 2026",
-        "meta": {
-          "eventType": "DIVIDEND",
-          "dateEpochMs": 1798470000000,
-          "amount": "20.00"
-        }
-      }
-    ],
-    "shortName": "TEMAIRAZU INC",
-    "longName": "Temairazu, Inc.",
-    "marketState": "CLOSED",
-    "regularMarketTime": 1796970600,
     "regularMarketChange": 10.0,
     "regularMarketChangePercent": 0.269179,
-    "messageBoardId": "finmb_25960644",
-    "exchangeTimezoneName": "Asia/Tokyo",
-    "exchangeTimezoneShortName": "JST",
-    "gmtOffSetMilliseconds": 32400000,
-    "market": "jp_market",
-    "esgPopulated": false,
-    "hasPrePostMarketData": false,
-    "firstTradeDateMilliseconds": 1142467200000,
-    "cryptoTradeable": false,
     "regularMarketPrice": 3725.0,
     "regularMarketDayRange": "3645.0 - 3785.0",
     "fullExchangeName": "Tokyo",
@@ -802,6 +778,30 @@
     "sourceInterval": 15,
     "exchangeDataDelayedBy": 20,
     "averageAnalystRating": "0.0 - Strong Buy",
+    "cryptoTradeable": false,
+    "hasPrePostMarketData": false,
+    "firstTradeDateMilliseconds": 1142467200000,
+    "marketState": "CLOSED",
+    "shortName": "TEMAIRAZU INC",
+    "longName": "Temairazu, Inc.",
+    "corporateActions": [
+      {
+        "header": "Dividend",
+        "message": "2477.T announced a cash dividend of JPY 20.00 with an ex-date of Dec. 29, 2026",
+        "meta": {
+          "eventType": "DIVIDEND",
+          "dateEpochMs": 1798470000000,
+          "amount": "20.00"
+        }
+      }
+    ],
+    "regularMarketTime": 1796970600,
+    "messageBoardId": "finmb_25960644",
+    "exchangeTimezoneName": "Asia/Tokyo",
+    "exchangeTimezoneShortName": "JST",
+    "gmtOffSetMilliseconds": 32400000,
+    "market": "jp_market",
+    "esgPopulated": false,
     "isCMEFuture": false,
     "trailingPegRatio": null
   }

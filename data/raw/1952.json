@@ -1,7 +1,7 @@
 {
   "ticker": "1952",
   "japanese_ticker": "1952.T",
-  "fetch_date": "2026-12-12T12:06:21.669322",
+  "fetch_date": "2026-12-13T09:56:21.704975",
   "financials": {
     "Tax Effect Of Unusual Items": {
       "2026-03-31 00:00:00": 275240000.0,
@@ -1191,17 +1191,18 @@
     "exchange": "JPX",
     "shortName": "SHIN NIPPON AIR TECHNOLOGIES CO",
     "longName": "Shin Nippon Air Technologies Co., Ltd.",
-    "corporateActions": [],
-    "regularMarketTime": 1796970600,
     "messageBoardId": "finmb_880826",
     "exchangeTimezoneName": "Asia/Tokyo",
     "exchangeTimezoneShortName": "JST",
     "gmtOffSetMilliseconds": 32400000,
     "market": "jp_market",
     "esgPopulated": false,
-    "marketState": "CLOSED",
+    "corporateActions": [],
+    "regularMarketTime": 1796970600,
     "hasPrePostMarketData": false,
     "firstTradeDateMilliseconds": 978307200000,
+    "marketState": "CLOSED",
+    "cryptoTradeable": false,
     "regularMarketChange": -40.0,
     "regularMarketChangePercent": -1.2461059,
     "regularMarketPrice": 3170.0,
@@ -1225,8 +1226,7 @@
     "sourceInterval": 15,
     "exchangeDataDelayedBy": 20,
     "prevName": "Shin Nippon Air Technologies Co. Ltd.",
-    "nameChangeDate": "2026-12-11",
-    "cryptoTradeable": false,
+    "nameChangeDate": "2026-12-12",
     "isCMEFuture": false,
     "trailingPegRatio": null
   }

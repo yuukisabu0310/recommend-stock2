@@ -1,7 +1,7 @@
 {
   "ticker": "1431",
   "japanese_ticker": "1431.T",
-  "fetch_date": "2026-12-12T12:02:52.604349",
+  "fetch_date": "2026-12-13T09:52:50.859363",
   "financials": {
     "Tax Effect Of Unusual Items": {
       "2026-06-30 00:00:00": -110498800.0,
@@ -1169,7 +1169,7 @@
     "mostRecentQuarter": 1790726400,
     "netIncomeToCommon": 164000000,
     "trailingEps": 7.06,
-    "pegRatio": 4.79,
+    "pegRatio": 4.76,
     "lastSplitFactor": "2:1",
     "lastSplitDate": 1617062400,
     "enterpriseToRevenue": 1.042,
@@ -1206,18 +1206,13 @@
     "triggerable": false,
     "customPriceAlertConfidence": "LOW",
     "exchange": "JPX",
-    "corporateActions": [
-      {
-        "header": "Dividend",
-        "message": "1431.T announced a cash dividend of JPY 1.60 with an ex-date of Dec. 29, 2026",
-        "meta": {
-          "eventType": "DIVIDEND",
-          "dateEpochMs": 1798470000000,
-          "amount": "1.60"
-        }
-      }
-    ],
-    "regularMarketTime": 1796970600,
+    "fiftyDayAverageChange": -29.900024,
+    "fiftyDayAverageChangePercent": -0.04902447,
+    "twoHundredDayAverageChange": -59.005005,
+    "twoHundredDayAverageChangePercent": -0.092338875,
+    "sourceInterval": 15,
+    "exchangeDataDelayedBy": 20,
+    "cryptoTradeable": false,
     "hasPrePostMarketData": false,
     "firstTradeDateMilliseconds": 1560816000000,
     "regularMarketChange": -4.0,
@@ -1236,13 +1231,20 @@
     "earningsTimestampEnd": 1747117800,
     "isEarningsDateEstimate": false,
     "epsTrailingTwelveMonths": 7.06,
-    "fiftyDayAverageChange": -29.900024,
-    "fiftyDayAverageChangePercent": -0.04902447,
-    "twoHundredDayAverageChange": -59.005005,
-    "twoHundredDayAverageChangePercent": -0.092338875,
-    "sourceInterval": 15,
-    "exchangeDataDelayedBy": 20,
-    "cryptoTradeable": false,
+    "marketState": "CLOSED",
+    "longName": "Lib Work Co.,Ltd.",
+    "corporateActions": [
+      {
+        "header": "Dividend",
+        "message": "1431.T announced a cash dividend of JPY 1.60 with an ex-date of Dec. 29, 2026",
+        "meta": {
+          "eventType": "DIVIDEND",
+          "dateEpochMs": 1798470000000,
+          "amount": "1.60"
+        }
+      }
+    ],
+    "regularMarketTime": 1796970600,
     "messageBoardId": "finmb_52302883",
     "exchangeTimezoneName": "Asia/Tokyo",
     "exchangeTimezoneShortName": "JST",
@@ -1250,8 +1252,6 @@
     "market": "jp_market",
     "esgPopulated": false,
     "shortName": "LIB WORK CO LTD",
-    "longName": "Lib Work Co.,Ltd.",
-    "marketState": "CLOSED",
     "isCMEFuture": false,
     "trailingPegRatio": null
   }

@@ -1,7 +1,7 @@
 {
   "ticker": "2154",
   "japanese_ticker": "2154.T",
-  "fetch_date": "2026-12-12T12:07:50.819431",
+  "fetch_date": "2026-12-13T09:57:53.781811",
   "financials": {
     "Tax Effect Of Unusual Items": {
       "2026-06-30 00:00:00": 0.0,
@@ -1010,7 +1010,7 @@
     "netIncomeToCommon": 11525999616,
     "trailingEps": 135.52,
     "forwardEps": 153.09,
-    "pegRatio": 0.93,
+    "pegRatio": 0.92,
     "lastSplitFactor": "2:1",
     "lastSplitDate": 1561507200,
     "enterpriseToRevenue": 0.986,
@@ -1055,32 +1055,8 @@
     "quoteSourceName": "Delayed Quote",
     "triggerable": false,
     "customPriceAlertConfidence": "LOW",
-    "exchange": "JPX",
-    "prevName": "BeNEXT Group Inc.",
-    "nameChangeDate": "2026-12-11",
-    "averageAnalystRating": "1.0 - Strong Buy",
-    "cryptoTradeable": false,
-    "longName": "Open Up Group Inc.",
     "hasPrePostMarketData": false,
     "firstTradeDateMilliseconds": 1181088000000,
-    "corporateActions": [
-      {
-        "header": "Dividend",
-        "message": "2154.T announced a cash dividend of JPY 40.00 with an ex-date of Dec. 29, 2026",
-        "meta": {
-          "eventType": "DIVIDEND",
-          "dateEpochMs": 1798470000000,
-          "amount": "40.00"
-        }
-      }
-    ],
-    "regularMarketTime": 1796970600,
-    "messageBoardId": "finmb_34230747",
-    "exchangeTimezoneName": "Asia/Tokyo",
-    "exchangeTimezoneShortName": "JST",
-    "gmtOffSetMilliseconds": 32400000,
-    "market": "jp_market",
-    "esgPopulated": false,
     "regularMarketChange": -24.0,
     "regularMarketChangePercent": -1.1527377,
     "regularMarketPrice": 2058.0,
@@ -1097,6 +1073,28 @@
     "earningsTimestampStart": 1801821600,
     "earningsTimestampEnd": 1801821600,
     "isEarningsDateEstimate": true,
+    "marketState": "CLOSED",
+    "corporateActions": [
+      {
+        "header": "Dividend",
+        "message": "2154.T announced a cash dividend of JPY 40.00 with an ex-date of Dec. 29, 2026",
+        "meta": {
+          "eventType": "DIVIDEND",
+          "dateEpochMs": 1798470000000,
+          "amount": "40.00"
+        }
+      }
+    ],
+    "regularMarketTime": 1796970600,
+    "exchange": "JPX",
+    "messageBoardId": "finmb_34230747",
+    "exchangeTimezoneName": "Asia/Tokyo",
+    "exchangeTimezoneShortName": "JST",
+    "gmtOffSetMilliseconds": 32400000,
+    "market": "jp_market",
+    "esgPopulated": false,
+    "shortName": "OPEN UP GROUP INC",
+    "longName": "Open Up Group Inc.",
     "epsTrailingTwelveMonths": 135.52,
     "epsForward": 153.09,
     "fiftyDayAverageChange": 41.380005,
@@ -1105,8 +1103,10 @@
     "twoHundredDayAverageChangePercent": 0.06892429,
     "sourceInterval": 15,
     "exchangeDataDelayedBy": 20,
-    "marketState": "CLOSED",
-    "shortName": "OPEN UP GROUP INC",
+    "prevName": "BeNEXT Group Inc.",
+    "nameChangeDate": "2026-12-12",
+    "averageAnalystRating": "1.0 - Strong Buy",
+    "cryptoTradeable": false,
     "isCMEFuture": false,
     "trailingPegRatio": null
   }

@@ -1,7 +1,7 @@
 {
   "ticker": "2594",
   "japanese_ticker": "2594.T",
-  "fetch_date": "2026-12-12T12:12:47.301210",
+  "fetch_date": "2026-12-13T10:02:47.135654",
   "financials": {
     "Tax Effect Of Unusual Items": {
       "2026-03-31 00:00:00": -1603000.0,
@@ -1299,6 +1299,7 @@
     "triggerable": false,
     "customPriceAlertConfidence": "LOW",
     "exchange": "JPX",
+    "cryptoTradeable": false,
     "hasPrePostMarketData": false,
     "firstTradeDateMilliseconds": 978307200000,
     "regularMarketChange": -1.0,
@@ -1323,10 +1324,6 @@
     "twoHundredDayAverageChangePercent": 0.07618069,
     "sourceInterval": 15,
     "exchangeDataDelayedBy": 20,
-    "cryptoTradeable": false,
-    "shortName": "KEY COFFEE INC",
-    "longName": "Key Coffee Inc.",
-    "marketState": "CLOSED",
     "corporateActions": [],
     "regularMarketTime": 1796970600,
     "messageBoardId": "finmb_882237",
@@ -1335,6 +1332,9 @@
     "gmtOffSetMilliseconds": 32400000,
     "market": "jp_market",
     "esgPopulated": false,
+    "marketState": "CLOSED",
+    "shortName": "KEY COFFEE INC",
+    "longName": "Key Coffee Inc.",
     "isCMEFuture": false,
     "trailingPegRatio": null
   }
