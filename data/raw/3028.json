@@ -1,7 +1,7 @@
 {
   "ticker": "3028",
   "japanese_ticker": "3028.T",
-  "fetch_date": "2026-12-19T02:04:48.600162",
+  "fetch_date": "2026-12-20T01:50:01.468372",
   "financials": {
     "Tax Effect Of Unusual Items": {
       "2026-06-30 00:00:00": -232720500.0,
@@ -1150,11 +1150,11 @@
     "netIncomeToCommon": 7219999744,
     "trailingEps": 187.93,
     "forwardEps": 128.4,
-    "pegRatio": 1.14,
+    "pegRatio": 1.15,
     "enterpriseToRevenue": 0.361,
     "enterpriseToEbitda": 6.299,
-    "52WeekChange": 0.11312795,
-    "SandP52WeekChange": 0.052981257,
+    "52WeekChange": 0.11265826,
+    "SandP52WeekChange": 0.061472774,
     "lastDividendValue": 30.0,
     "lastDividendDate": 1814227200,
     "quoteType": "EQUITY",
@@ -1187,6 +1187,8 @@
     "triggerable": false,
     "customPriceAlertConfidence": "LOW",
     "exchange": "JPX",
+    "shortName": "ALPEN CO LTD",
+    "longName": "Alpen Co.,Ltd.",
     "regularMarketChange": 9.0,
     "regularMarketChangePercent": 0.34246576,
     "regularMarketPrice": 2637.0,
@@ -1198,30 +1200,7 @@
     "fiftyTwoWeekRange": "1851.0 - 2738.0",
     "fiftyTwoWeekHighChange": -101.0,
     "fiftyTwoWeekHighChangePercent": -0.036888238,
-    "fiftyTwoWeekChangePercent": 11.312795,
-    "shortName": "ALPEN CO LTD",
-    "longName": "Alpen Co.,Ltd.",
-    "hasPrePostMarketData": false,
-    "firstTradeDateMilliseconds": 1143158400000,
-    "marketState": "CLOSED",
-    "corporateActions": [
-      {
-        "header": "Dividend",
-        "message": "3028.T announced a cash dividend of JPY 30.00 with an ex-date of Dec. 29, 2026",
-        "meta": {
-          "eventType": "DIVIDEND",
-          "dateEpochMs": 1798470000000,
-          "amount": "30.00"
-        }
-      }
-    ],
-    "regularMarketTime": 1797575400,
-    "messageBoardId": "finmb_5478185",
-    "exchangeTimezoneName": "Asia/Tokyo",
-    "exchangeTimezoneShortName": "JST",
-    "gmtOffSetMilliseconds": 32400000,
-    "market": "jp_market",
-    "esgPopulated": false,
+    "fiftyTwoWeekChangePercent": 11.265826,
     "earningsTimestampStart": 1754461800,
     "earningsTimestampEnd": 1754980200,
     "isEarningsDateEstimate": true,
@@ -1235,6 +1214,27 @@
     "exchangeDataDelayedBy": 20,
     "averageAnalystRating": "0.0 - Strong Buy",
     "cryptoTradeable": false,
+    "messageBoardId": "finmb_5478185",
+    "exchangeTimezoneName": "Asia/Tokyo",
+    "exchangeTimezoneShortName": "JST",
+    "gmtOffSetMilliseconds": 32400000,
+    "market": "jp_market",
+    "esgPopulated": false,
+    "corporateActions": [
+      {
+        "header": "Dividend",
+        "message": "3028.T announced a cash dividend of JPY 30.00 with an ex-date of Dec. 29, 2026",
+        "meta": {
+          "eventType": "DIVIDEND",
+          "dateEpochMs": 1798470000000,
+          "amount": "30.00"
+        }
+      }
+    ],
+    "regularMarketTime": 1797575400,
+    "marketState": "CLOSED",
+    "hasPrePostMarketData": false,
+    "firstTradeDateMilliseconds": 1143158400000,
     "isCMEFuture": false,
     "trailingPegRatio": null
   }

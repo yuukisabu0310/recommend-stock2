@@ -1,7 +1,7 @@
 {
   "ticker": "2109",
   "japanese_ticker": "2109.T",
-  "fetch_date": "2026-12-19T01:54:06.881604",
+  "fetch_date": "2026-12-20T01:39:30.969399",
   "financials": {
     "Tax Effect Of Unusual Items": {
       "2026-03-31 00:00:00": -2204400000.0,
@@ -1329,8 +1329,8 @@
     "lastSplitDate": 1475020800,
     "enterpriseToRevenue": 0.681,
     "enterpriseToEbitda": 6.301,
-    "52WeekChange": 0.07680488,
-    "SandP52WeekChange": 0.052981257,
+    "52WeekChange": 0.07846153,
+    "SandP52WeekChange": 0.061472774,
     "lastDividendValue": 70.0,
     "lastDividendDate": 1806364800,
     "quoteType": "EQUITY",
@@ -1364,6 +1364,7 @@
     "triggerable": false,
     "customPriceAlertConfidence": "LOW",
     "exchange": "JPX",
+    "cryptoTradeable": false,
     "regularMarketChange": 0.0,
     "regularMarketChangePercent": 0.0,
     "regularMarketPrice": 3505.0,
@@ -1375,10 +1376,9 @@
     "fiftyTwoWeekRange": "3150.0 - 3920.0",
     "fiftyTwoWeekHighChange": -415.0,
     "fiftyTwoWeekHighChangePercent": -0.10586735,
-    "fiftyTwoWeekChangePercent": 7.6804876,
+    "fiftyTwoWeekChangePercent": 7.846153,
     "earningsTimestampStart": 1753768800,
     "earningsTimestampEnd": 1754287200,
-    "cryptoTradeable": false,
     "isEarningsDateEstimate": true,
     "epsTrailingTwelveMonths": 111.54,
     "fiftyDayAverageChange": -110.19995,
@@ -1390,7 +1390,6 @@
     "prevName": "Mitsui Sugar Co., Ltd.",
     "nameChangeDate": "2026-12-18",
     "corporateActions": [],
-    "marketState": "CLOSED",
     "regularMarketTime": 1797575400,
     "messageBoardId": "finmb_880505",
     "exchangeTimezoneName": "Asia/Tokyo",
@@ -1402,6 +1401,7 @@
     "longName": "Mitsui DM Sugar Co.,Ltd.",
     "hasPrePostMarketData": false,
     "firstTradeDateMilliseconds": 978307200000,
+    "marketState": "CLOSED",
     "isCMEFuture": false,
     "trailingPegRatio": null
   }

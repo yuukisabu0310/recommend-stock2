@@ -1,7 +1,7 @@
 {
   "ticker": "1414",
   "japanese_ticker": "1414.T",
-  "fetch_date": "2026-12-19T01:49:19.166211",
+  "fetch_date": "2026-12-20T01:34:49.880342",
   "financials": {
     "Tax Effect Of Unusual Items": {
       "2026-06-30 00:00:00": 367564903.420167,
@@ -976,7 +976,7 @@
     "regularMarketDayLow": 1187.0,
     "regularMarketDayHigh": 1200.5,
     "dividendRate": 45.75,
-    "dividendYield": 3.81,
+    "dividendYield": 3.83,
     "exDividendDate": 1798502400,
     "payoutRatio": 0.6286,
     "fiveYearAvgDividendYield": 2.5,
@@ -1021,13 +1021,13 @@
     "netIncomeToCommon": 14814999552,
     "trailingEps": 72.43,
     "forwardEps": 311.07,
-    "pegRatio": 3.01,
+    "pegRatio": 2.99,
     "lastSplitFactor": "4:1",
     "lastSplitDate": 1766966400,
     "enterpriseToRevenue": 2.452,
     "enterpriseToEbitda": 10.458,
-    "52WeekChange": -0.06710887,
-    "SandP52WeekChange": 0.052981257,
+    "52WeekChange": -0.063821435,
+    "SandP52WeekChange": 0.061472774,
     "lastDividendValue": 25.5,
     "lastDividendDate": 1814227200,
     "quoteType": "EQUITY",
@@ -1063,21 +1063,7 @@
     "quoteSourceName": "Delayed Quote",
     "triggerable": false,
     "customPriceAlertConfidence": "LOW",
-    "hasPrePostMarketData": false,
-    "firstTradeDateMilliseconds": 978307200000,
     "exchange": "JPX",
-    "corporateActions": [
-      {
-        "header": "Dividend",
-        "message": "1414.T announced a cash dividend of JPY 21.00 with an ex-date of Dec. 29, 2026",
-        "meta": {
-          "eventType": "DIVIDEND",
-          "dateEpochMs": 1798470000000,
-          "amount": "21.00"
-        }
-      }
-    ],
-    "regularMarketTime": 1797575400,
     "regularMarketChange": -4.5,
     "regularMarketChangePercent": -0.375,
     "regularMarketPrice": 1195.5,
@@ -1089,7 +1075,7 @@
     "fiftyTwoWeekRange": "1187.0 - 1537.0",
     "fiftyTwoWeekHighChange": -341.5,
     "fiftyTwoWeekHighChangePercent": -0.22218607,
-    "fiftyTwoWeekChangePercent": -6.710887,
+    "fiftyTwoWeekChangePercent": -6.3821435,
     "earningsTimestamp": 1794292200,
     "earningsTimestampStart": 1802167200,
     "earningsTimestampEnd": 1802167200,
@@ -1106,15 +1092,29 @@
     "exchangeDataDelayedBy": 20,
     "averageAnalystRating": "3.0 - Hold",
     "cryptoTradeable": false,
-    "longName": "SHO-BOND Holdings Co.,Ltd.",
-    "shortName": "SHO-BOND HOLDINGS CO LTD",
     "marketState": "CLOSED",
+    "hasPrePostMarketData": false,
+    "firstTradeDateMilliseconds": 978307200000,
+    "corporateActions": [
+      {
+        "header": "Dividend",
+        "message": "1414.T announced a cash dividend of JPY 21.00 with an ex-date of Dec. 29, 2026",
+        "meta": {
+          "eventType": "DIVIDEND",
+          "dateEpochMs": 1798470000000,
+          "amount": "21.00"
+        }
+      }
+    ],
+    "regularMarketTime": 1797575400,
     "messageBoardId": "finmb_878204",
     "exchangeTimezoneName": "Asia/Tokyo",
     "exchangeTimezoneShortName": "JST",
     "gmtOffSetMilliseconds": 32400000,
     "market": "jp_market",
     "esgPopulated": false,
+    "shortName": "SHO-BOND HOLDINGS CO LTD",
+    "longName": "SHO-BOND Holdings Co.,Ltd.",
     "isCMEFuture": false,
     "trailingPegRatio": null
   }

@@ -1,7 +1,7 @@
 {
   "ticker": "2764",
   "japanese_ticker": "2764.T",
-  "fetch_date": "2026-12-19T02:01:36.244572",
+  "fetch_date": "2026-12-20T01:46:51.323820",
   "financials": {
     "Tax Effect Of Unusual Items": {
       "2026-03-31 00:00:00": -16024000.0,
@@ -1203,7 +1203,7 @@
     "enterpriseToRevenue": 0.946,
     "enterpriseToEbitda": 22.217,
     "52WeekChange": 0.24166667,
-    "SandP52WeekChange": 0.052981257,
+    "SandP52WeekChange": 0.061472774,
     "lastDividendValue": 1.22,
     "lastDividendDate": 1806364800,
     "quoteType": "EQUITY",
@@ -1236,8 +1236,7 @@
     "triggerable": false,
     "customPriceAlertConfidence": "LOW",
     "exchange": "JPX",
-    "fullExchangeName": "Tokyo",
-    "averageDailyVolume3Month": 196266,
+    "cryptoTradeable": false,
     "fiftyTwoWeekLowChange": 35.0,
     "fiftyTwoWeekLowChangePercent": 0.30701753,
     "fiftyTwoWeekRange": "114.0 - 180.0",
@@ -1260,10 +1259,10 @@
     "regularMarketChangePercent": 0.6756757,
     "regularMarketPrice": 149.0,
     "regularMarketDayRange": "146.0 - 152.0",
-    "marketState": "CLOSED",
+    "fullExchangeName": "Tokyo",
+    "averageDailyVolume3Month": 196266,
     "shortName": "HIRAMATSU INC",
     "longName": "Hiramatsu Inc.",
-    "cryptoTradeable": false,
     "corporateActions": [],
     "regularMarketTime": 1797575400,
     "messageBoardId": "finmb_4069933",
@@ -1272,6 +1271,7 @@
     "gmtOffSetMilliseconds": 32400000,
     "market": "jp_market",
     "esgPopulated": false,
+    "marketState": "CLOSED",
     "isCMEFuture": false,
     "trailingPegRatio": null
   }

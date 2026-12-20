@@ -1,7 +1,7 @@
 {
   "ticker": "2329",
   "japanese_ticker": "2329.T",
-  "fetch_date": "2026-12-19T01:56:56.665943",
+  "fetch_date": "2026-12-20T01:42:14.506522",
   "financials": {
     "Tax Effect Of Unusual Items": {
       "2026-03-31 00:00:00": 1548404000.0,
@@ -1136,7 +1136,7 @@
     "regularMarketDayLow": 436.0,
     "regularMarketDayHigh": 447.0,
     "dividendRate": 27.08,
-    "dividendYield": 6.2,
+    "dividendYield": 6.21,
     "exDividendDate": 1798502400,
     "payoutRatio": 0.7924,
     "fiveYearAvgDividendYield": 3.0,
@@ -1181,13 +1181,13 @@
     "earningsQuarterlyGrowth": -0.906,
     "netIncomeToCommon": 4703000064,
     "trailingEps": 34.16,
-    "pegRatio": 0.67,
+    "pegRatio": 0.66,
     "lastSplitFactor": "3:1",
     "lastSplitDate": 1719446400,
     "enterpriseToRevenue": 0.472,
     "enterpriseToEbitda": 7.076,
-    "52WeekChange": -0.31554163,
-    "SandP52WeekChange": 0.052981257,
+    "52WeekChange": -0.31661445,
+    "SandP52WeekChange": 0.061472774,
     "lastDividendValue": 6.77,
     "lastDividendDate": 1806364800,
     "quoteType": "EQUITY",
@@ -1221,26 +1221,7 @@
     "triggerable": false,
     "customPriceAlertConfidence": "LOW",
     "exchange": "JPX",
-    "messageBoardId": "finmb_5522618",
-    "exchangeTimezoneName": "Asia/Tokyo",
-    "exchangeTimezoneShortName": "JST",
-    "gmtOffSetMilliseconds": 32400000,
-    "market": "jp_market",
-    "esgPopulated": false,
-    "regularMarketTime": 1797575400,
-    "corporateActions": [
-      {
-        "header": "Dividend",
-        "message": "2329.T announced a cash dividend of JPY 6.76 with an ex-date of Dec. 29, 2026",
-        "meta": {
-          "eventType": "DIVIDEND",
-          "dateEpochMs": 1798470000000,
-          "amount": "6.76"
-        }
-      }
-    ],
     "cryptoTradeable": false,
-    "marketState": "CLOSED",
     "hasPrePostMarketData": false,
     "firstTradeDateMilliseconds": 1034035200000,
     "regularMarketChange": -1.0,
@@ -1254,7 +1235,7 @@
     "fiftyTwoWeekRange": "434.0 - 668.0",
     "fiftyTwoWeekHighChange": -232.0,
     "fiftyTwoWeekHighChangePercent": -0.3473054,
-    "fiftyTwoWeekChangePercent": -31.554163,
+    "fiftyTwoWeekChangePercent": -31.661446,
     "earningsTimestampStart": 1747377000,
     "earningsTimestampEnd": 1747377000,
     "isEarningsDateEstimate": false,
@@ -1265,8 +1246,27 @@
     "twoHundredDayAverageChangePercent": -0.17010868,
     "sourceInterval": 15,
     "exchangeDataDelayedBy": 20,
+    "messageBoardId": "finmb_5522618",
+    "exchangeTimezoneName": "Asia/Tokyo",
+    "exchangeTimezoneShortName": "JST",
+    "gmtOffSetMilliseconds": 32400000,
+    "market": "jp_market",
+    "esgPopulated": false,
     "shortName": "TOHOKUSHINSHA FILM CORPORATION",
     "longName": "Tohokushinsha Film Corporation",
+    "corporateActions": [
+      {
+        "header": "Dividend",
+        "message": "2329.T announced a cash dividend of JPY 6.76 with an ex-date of Dec. 29, 2026",
+        "meta": {
+          "eventType": "DIVIDEND",
+          "dateEpochMs": 1798470000000,
+          "amount": "6.76"
+        }
+      }
+    ],
+    "regularMarketTime": 1797575400,
+    "marketState": "CLOSED",
     "isCMEFuture": false,
     "trailingPegRatio": null
   }
