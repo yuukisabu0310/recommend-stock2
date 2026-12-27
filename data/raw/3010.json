@@ -1,7 +1,7 @@
 {
   "ticker": "3010",
   "japanese_ticker": "3010.T",
-  "fetch_date": "2026-12-26T02:56:51.838214",
+  "fetch_date": "2026-12-27T02:22:34.545646",
   "financials": {
     "Tax Effect Of Unusual Items": {
       "2026-03-31 00:00:00": -10151600.0,
@@ -1215,7 +1215,7 @@
     "regularMarketDayLow": 203.0,
     "regularMarketDayHigh": 209.0,
     "dividendRate": 20.0,
-    "dividendYield": 9.85,
+    "dividendYield": 9.66,
     "exDividendDate": 1806364800,
     "payoutRatio": 0.2935,
     "beta": 0.181,
@@ -1267,7 +1267,7 @@
     "enterpriseToRevenue": 1.375,
     "enterpriseToEbitda": 10.493,
     "52WeekChange": 0.08376968,
-    "SandP52WeekChange": 0.07229352,
+    "SandP52WeekChange": 0.076051235,
     "lastDividendValue": 10.0,
     "lastDividendDate": 1806364800,
     "quoteType": "EQUITY",
@@ -1301,6 +1301,8 @@
     "triggerable": false,
     "customPriceAlertConfidence": "LOW",
     "exchange": "JPX",
+    "hasPrePostMarketData": false,
+    "firstTradeDateMilliseconds": 978566400000,
     "regularMarketChange": 4.0,
     "regularMarketChangePercent": 1.9704434,
     "regularMarketPrice": 207.0,
@@ -1327,6 +1329,7 @@
     "prevName": "KachikaiHatsu Co., Ltd.",
     "nameChangeDate": "2026-12-26",
     "cryptoTradeable": false,
+    "marketState": "CLOSED",
     "shortName": "POLARIS HOLDINGS CO LTD",
     "longName": "Polaris Holdings Co., Ltd.",
     "corporateActions": [],
@@ -1337,9 +1340,6 @@
     "gmtOffSetMilliseconds": 32400000,
     "market": "jp_market",
     "esgPopulated": false,
-    "hasPrePostMarketData": false,
-    "firstTradeDateMilliseconds": 978566400000,
-    "marketState": "CLOSED",
     "isCMEFuture": false,
     "trailingPegRatio": null
   }

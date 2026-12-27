@@ -1,7 +1,7 @@
 {
   "ticker": "1888",
   "japanese_ticker": "1888.T",
-  "fetch_date": "2026-12-26T02:45:51.364241",
+  "fetch_date": "2026-12-27T02:11:39.639667",
   "financials": {
     "Tax Effect Of Unusual Items": {
       "2026-03-31 00:00:00": 14617000.0,
@@ -1220,8 +1220,8 @@
     "lastSplitDate": 1506470400,
     "enterpriseToRevenue": 0.42,
     "enterpriseToEbitda": 4.725,
-    "52WeekChange": -0.18770224,
-    "SandP52WeekChange": 0.07229352,
+    "52WeekChange": -0.19637138,
+    "SandP52WeekChange": 0.076051235,
     "lastDividendValue": 145.0,
     "lastDividendDate": 1806364800,
     "quoteType": "EQUITY",
@@ -1255,8 +1255,6 @@
     "triggerable": false,
     "customPriceAlertConfidence": "LOW",
     "exchange": "JPX",
-    "hasPrePostMarketData": false,
-    "firstTradeDateMilliseconds": 978307200000,
     "regularMarketChange": 0.0,
     "regularMarketChangePercent": 0.0,
     "regularMarketPrice": 3765.0,
@@ -1268,7 +1266,7 @@
     "fiftyTwoWeekRange": "3135.0 - 5390.0",
     "fiftyTwoWeekHighChange": -1625.0,
     "fiftyTwoWeekHighChangePercent": -0.30148423,
-    "fiftyTwoWeekChangePercent": -18.770224,
+    "fiftyTwoWeekChangePercent": -19.637138,
     "earningsTimestampStart": 1754463600,
     "earningsTimestampEnd": 1754982000,
     "isEarningsDateEstimate": true,
@@ -1280,7 +1278,6 @@
     "sourceInterval": 15,
     "exchangeDataDelayedBy": 20,
     "cryptoTradeable": false,
-    "marketState": "CLOSED",
     "shortName": "WAKACHIKU CONSTRUCTION CO",
     "longName": "Wakachiku Construction Co., Ltd.",
     "corporateActions": [],
@@ -1291,6 +1288,9 @@
     "gmtOffSetMilliseconds": 32400000,
     "market": "jp_market",
     "esgPopulated": false,
+    "hasPrePostMarketData": false,
+    "firstTradeDateMilliseconds": 978307200000,
+    "marketState": "CLOSED",
     "isCMEFuture": false,
     "trailingPegRatio": null
   }

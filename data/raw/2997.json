@@ -1,7 +1,7 @@
 {
   "ticker": "2997",
   "japanese_ticker": "2997.T",
-  "fetch_date": "2026-12-26T02:56:39.306840",
+  "fetch_date": "2026-12-27T02:22:23.209005",
   "financials": {
     "Tax Effect Of Unusual Items": {
       "2026-01-31 00:00:00": 768913.0,
@@ -1159,8 +1159,8 @@
     "lastSplitDate": 1797379200,
     "enterpriseToRevenue": 1.59,
     "enterpriseToEbitda": 45.39,
-    "52WeekChange": 356368.9,
-    "SandP52WeekChange": 0.07229352,
+    "52WeekChange": 334787.94,
+    "SandP52WeekChange": 0.076051235,
     "quoteType": "EQUITY",
     "currentPrice": 1333.0,
     "recommendationKey": "none",
@@ -1189,6 +1189,8 @@
     "triggerable": false,
     "customPriceAlertConfidence": "LOW",
     "exchange": "JPX",
+    "hasPrePostMarketData": false,
+    "firstTradeDateMilliseconds": 1651017600000,
     "regularMarketChange": 0.0,
     "regularMarketChangePercent": 0.0,
     "regularMarketPrice": 1333.0,
@@ -1200,7 +1202,7 @@
     "fiftyTwoWeekRange": "881.0 - 4.20475328E8",
     "fiftyTwoWeekHighChange": -420473984.0,
     "fiftyTwoWeekHighChangePercent": -0.9999968,
-    "fiftyTwoWeekChangePercent": 35636892.0,
+    "fiftyTwoWeekChangePercent": 33478794.0,
     "earningsTimestampStart": 1749812340,
     "earningsTimestampEnd": 1749812340,
     "earningsCallTimestampStart": 1734087540,
@@ -1214,6 +1216,7 @@
     "sourceInterval": 15,
     "exchangeDataDelayedBy": 20,
     "cryptoTradeable": false,
+    "marketState": "CLOSED",
     "shortName": "STORAGE-OH CO LTD",
     "longName": "Storage-OH Co Ltd",
     "corporateActions": [],
@@ -1224,9 +1227,6 @@
     "gmtOffSetMilliseconds": 32400000,
     "market": "jp_market",
     "esgPopulated": false,
-    "hasPrePostMarketData": false,
-    "firstTradeDateMilliseconds": 1651017600000,
-    "marketState": "CLOSED",
     "isCMEFuture": false,
     "trailingPegRatio": null
   }
