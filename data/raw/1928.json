@@ -1,7 +1,7 @@
 {
   "ticker": "1928",
   "japanese_ticker": "1928.T",
-  "fetch_date": "2027-01-01T03:29:58.596430",
+  "fetch_date": "2027-01-02T03:05:02.309947",
   "financials": {
     "Tax Effect Of Unusual Items": {
       "2026-01-31 00:00:00": 3298101335.254194,
@@ -1141,7 +1141,7 @@
     "compensationRisk": 1,
     "shareHolderRightsRisk": 1,
     "overallRisk": 1,
-    "governanceEpochDate": 1796083200,
+    "governanceEpochDate": 1798761600,
     "compensationAsOfEpochDate": 1798675200,
     "executiveTeam": [],
     "maxAge": 86400,
@@ -1164,7 +1164,7 @@
     "forwardPE": 8.880411,
     "volume": 2897800,
     "regularMarketVolume": 2897800,
-    "averageVolume": 3064540,
+    "averageVolume": 3077704,
     "averageVolume10days": 3090090,
     "averageDailyVolume10Day": 3090090,
     "bid": 3352.0,
@@ -1191,7 +1191,7 @@
     "floatShares": 611409926,
     "sharesOutstanding": 648403407,
     "heldPercentInsiders": 0.07625,
-    "heldPercentInstitutions": 0.55138,
+    "heldPercentInstitutions": 0.55149,
     "impliedSharesOutstanding": 648403407,
     "bookValue": 3378.109,
     "priceToBook": 0.9922711,
@@ -1206,7 +1206,7 @@
     "enterpriseToRevenue": 0.867,
     "enterpriseToEbitda": 8.576,
     "52WeekChange": -0.041738153,
-    "SandP52WeekChange": 0.0689615,
+    "SandP52WeekChange": 0.059363127,
     "lastDividendValue": 73.0,
     "lastDividendDate": 1801094400,
     "quoteType": "EQUITY",
@@ -1244,12 +1244,29 @@
     "triggerable": false,
     "customPriceAlertConfidence": "LOW",
     "exchange": "JPX",
-    "regularMarketChange": 20.0,
-    "regularMarketChangePercent": 0.6002401,
-    "regularMarketPrice": 3352.0,
-    "regularMarketDayRange": "3342.0 - 3374.0",
+    "fiftyDayAverageChange": -62.0,
+    "fiftyDayAverageChangePercent": -0.018160516,
+    "twoHundredDayAverageChange": -64.69507,
+    "twoHundredDayAverageChangePercent": -0.018934984,
+    "sourceInterval": 15,
+    "exchangeDataDelayedBy": 20,
+    "prevName": "TraDAO",
+    "nameChangeDate": "2027-01-01",
+    "averageAnalystRating": "2.6 - Hold",
+    "cryptoTradeable": false,
+    "corporateActions": [
+      {
+        "header": "Dividend",
+        "message": "1928.T announced a cash dividend of JPY 73.00 with an ex-date of Jan. 28, 2027",
+        "meta": {
+          "eventType": "DIVIDEND",
+          "dateEpochMs": 1801062000000,
+          "amount": "73.00"
+        }
+      }
+    ],
     "fullExchangeName": "Tokyo",
-    "averageDailyVolume3Month": 3064540,
+    "averageDailyVolume3Month": 3077704,
     "fiftyTwoWeekLowChange": 206.0,
     "fiftyTwoWeekLowChangePercent": 0.06547997,
     "fiftyTwoWeekRange": "3146.0 - 3832.0",
@@ -1264,32 +1281,6 @@
     "isEarningsDateEstimate": true,
     "epsTrailingTwelveMonths": 381.73,
     "epsForward": 377.46,
-    "fiftyDayAverageChange": -62.0,
-    "fiftyDayAverageChangePercent": -0.018160516,
-    "twoHundredDayAverageChange": -64.69507,
-    "twoHundredDayAverageChangePercent": -0.018934984,
-    "sourceInterval": 15,
-    "exchangeDataDelayedBy": 20,
-    "prevName": "TraDAO",
-    "nameChangeDate": "2026-12-31",
-    "averageAnalystRating": "2.6 - Hold",
-    "firstTradeDateMilliseconds": 946944000000,
-    "marketState": "CLOSED",
-    "shortName": "SEKISUI HOUSE",
-    "longName": "Sekisui House, Ltd.",
-    "hasPrePostMarketData": false,
-    "cryptoTradeable": false,
-    "corporateActions": [
-      {
-        "header": "Dividend",
-        "message": "1928.T announced a cash dividend of JPY 73.00 with an ex-date of Jan. 28, 2027",
-        "meta": {
-          "eventType": "DIVIDEND",
-          "dateEpochMs": 1801062000000,
-          "amount": "73.00"
-        }
-      }
-    ],
     "regularMarketTime": 1798612200,
     "messageBoardId": "finmb_873695",
     "exchangeTimezoneName": "Asia/Tokyo",
@@ -1297,6 +1288,15 @@
     "gmtOffSetMilliseconds": 32400000,
     "market": "jp_market",
     "esgPopulated": false,
+    "shortName": "SEKISUI HOUSE",
+    "longName": "Sekisui House, Ltd.",
+    "marketState": "CLOSED",
+    "hasPrePostMarketData": false,
+    "firstTradeDateMilliseconds": 946944000000,
+    "regularMarketChange": 20.0,
+    "regularMarketChangePercent": 0.6002401,
+    "regularMarketPrice": 3352.0,
+    "regularMarketDayRange": "3342.0 - 3374.0",
     "isCMEFuture": false,
     "trailingPegRatio": null
   }
